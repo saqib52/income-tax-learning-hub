@@ -1,16 +1,23 @@
 """FastAPI application exposing Phase 1–3 backend logic to the Next.js frontend.
 
+Includes:
+- Optional access-key protection via `APP_ACCESS_KEY` (header: `X-Access-Key`)
+- Permanent Neon Postgres JSONB storage for StudyPacks & LearningProgress
+  with automatic local disk fallback when DATABASE_URL is unset/unreachable.
+
 Strictly educational — no tax calculators, IRIS integration, or advisory endpoints.
 """
 
 from __future__ import annotations
 
+import hmac
+import logging
 import os
 from functools import lru_cache
 from pathlib import Path
 from typing import Optional
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
@@ -23,9 +30,10 @@ from tax_lab.dashboard.data_loader import (
 from tax_lab.dashboard.progress_store import (
     LearningProgress,
     QuizAttempt,
-    load_progress,
-    save_progress,
+    load_progress as load_local_progress,
+    save_progress as save_local_progress,
 )
+from tax_lab.db.neon_store import NeonAppStore
 from tax_lab.learning.exporter import export_study_pack
 from tax_lab.learning.models import StudyPack
 from tax_lab.learning.study_pack_builder import generate_study_pack
@@ -34,6 +42,8 @@ from tax_lab.rag.models import GroundedAnswer
 from tax_lab.rag.qa_engine import answer_question
 from tax_lab.rag.retriever import HybridRetriever
 from tax_lab.rag.vector_store import NeonPgVectorStore, NeonVectorConfig
+
+logger = logging.getLogger(__name__)
 
 LEARNING_DIR: Path = DATA_DIR / "learning"
 CHUNKS_PATH: Path = PROCESSED_DIR / "rag_index" / "chunks.jsonl"
@@ -54,9 +64,10 @@ _load_env()
 
 app = FastAPI(
     title="Pakistan Income Tax Learning Lab API",
-    version="0.2.0",
+    version="0.3.0",
     description="Educational backend powering the Next.js frontend.",
 )
+
 
 def _get_allowed_origins() -> list[str]:
     raw = os.getenv("ALLOWED_ORIGINS", "").strip()
@@ -81,21 +92,114 @@ app.add_middleware(
 )
 
 
+# --- Optional Access-Key Protection ---
+
+
+def _configured_access_key() -> str:
+    return os.getenv("APP_ACCESS_KEY", "").strip()
+
+
+def require_access_key(
+    x_access_key: Optional[str] = Header(default=None, alias="X-Access-Key"),
+) -> None:
+    expected = _configured_access_key()
+    if not expected:
+        return
+    provided = (x_access_key or "").strip()
+    if not provided or not hmac.compare_digest(provided, expected):
+        raise HTTPException(
+            status_code=401,
+            detail="Invalid or missing access code.",
+        )
+
+
+# --- Persistence Helpers (Neon Postgres with local disk fallback) ---
+
+
+_SEEDED_NEON = False
+
+
+def _get_neon_store() -> Optional[NeonAppStore]:
+    store = NeonAppStore()
+    return store if store.is_configured else None
+
+
+def _all_study_packs() -> list[StudyPack]:
+    global _SEEDED_NEON
+    local_packs = load_study_packs(LEARNING_DIR)
+    store = _get_neon_store()
+    if store is None:
+        return local_packs
+    try:
+        if not _SEEDED_NEON:
+            store.seed_missing_packs(local_packs)
+            _SEEDED_NEON = True
+        remote = store.list_study_packs()
+        if remote:
+            return remote
+    except Exception as exc:  # noqa: BLE001
+        logger.warning("Neon study pack read failed, falling back to disk: %s", exc)
+    return local_packs
+
+
+def _find_pack(slug: str) -> StudyPack:
+    store = _get_neon_store()
+    if store is not None:
+        try:
+            remote = store.get_study_pack(slug)
+            if remote is not None:
+                return remote
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Neon study pack lookup failed: %s", exc)
+    for p in load_study_packs(LEARNING_DIR):
+        if p.slug == slug:
+            return p
+    raise HTTPException(status_code=404, detail=f"Study pack '{slug}' not found.")
+
+
+def _save_study_pack(pack: StudyPack) -> None:
+    export_study_pack(pack, LEARNING_DIR)
+    store = _get_neon_store()
+    if store is not None:
+        try:
+            store.save_study_pack(pack)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Neon study pack save failed: %s", exc)
+
+
+def _read_progress(user_key: str = "default") -> LearningProgress:
+    store = _get_neon_store()
+    if store is not None:
+        try:
+            remote = store.load_progress(user_key)
+            if remote is not None:
+                return remote
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Neon progress read failed, falling back to disk: %s", exc)
+    return load_local_progress(PROGRESS_PATH)
+
+
+def _write_progress(progress: LearningProgress, user_key: str = "default") -> None:
+    save_local_progress(progress, PROGRESS_PATH)
+    store = _get_neon_store()
+    if store is not None:
+        try:
+            store.save_progress(progress, user_key)
+        except Exception as exc:  # noqa: BLE001
+            logger.warning("Neon progress save failed: %s", exc)
+
+
 @lru_cache(maxsize=1)
 def _get_bm25_index() -> KeywordBM25Index:
     chunks = load_rag_chunks(CHUNKS_PATH)
     return KeywordBM25Index(chunks)
 
 
-def _find_pack(slug: str) -> StudyPack:
-    packs = load_study_packs(LEARNING_DIR)
-    for p in packs:
-        if p.slug == slug:
-            return p
-    raise HTTPException(status_code=404, detail=f"Study pack '{slug}' not found.")
+# --- Request / Response Schemas ---
 
 
-# --- Request Schemas ---
+class AuthVerifyRequest(BaseModel):
+    access_key: str = Field(default="")
 
 
 class QARequest(BaseModel):
@@ -162,7 +266,7 @@ def _summarize_pack(p: StudyPack, progress: LearningProgress) -> PackSummary:
     )
 
 
-# --- Endpoints ---
+# --- Public Endpoints ---
 
 
 @app.get("/api/health")
@@ -173,13 +277,29 @@ def health() -> dict:
         "chunk_count": kw_index.n_docs,
         "neon_configured": bool(os.getenv("DATABASE_URL", "").strip()),
         "gemini_configured": bool(os.getenv("GOOGLE_API_KEY", "").strip()),
+        "auth_required": bool(_configured_access_key()),
+        "persistent_storage": "neon_postgres" if _get_neon_store() else "local_disk",
     }
 
 
-@app.get("/api/overview")
+@app.post("/api/auth/verify")
+def verify_auth(req: AuthVerifyRequest) -> dict:
+    expected = _configured_access_key()
+    if not expected:
+        return {"valid": True, "auth_required": False}
+    is_valid = hmac.compare_digest(req.access_key.strip(), expected)
+    if not is_valid:
+        raise HTTPException(status_code=401, detail="Invalid access code.")
+    return {"valid": True, "auth_required": True}
+
+
+# --- Protected Endpoints ---
+
+
+@app.get("/api/overview", dependencies=[Depends(require_access_key)])
 def overview() -> dict:
-    packs = load_study_packs(LEARNING_DIR)
-    progress = load_progress(PROGRESS_PATH)
+    packs = _all_study_packs()
+    progress = _read_progress()
     reports = load_quality_reports(PROCESSED_DIR)
     kw_index = _get_bm25_index()
 
@@ -208,22 +328,23 @@ def overview() -> dict:
         },
         "neon_configured": bool(os.getenv("DATABASE_URL", "").strip()),
         "gemini_configured": bool(os.getenv("GOOGLE_API_KEY", "").strip()),
+        "persistent_storage": "neon_postgres" if _get_neon_store() else "local_disk",
     }
 
 
-@app.get("/api/packs", response_model=list[PackSummary])
+@app.get("/api/packs", response_model=list[PackSummary], dependencies=[Depends(require_access_key)])
 def list_packs() -> list[PackSummary]:
-    packs = load_study_packs(LEARNING_DIR)
-    progress = load_progress(PROGRESS_PATH)
+    packs = _all_study_packs()
+    progress = _read_progress()
     return [_summarize_pack(p, progress) for p in packs]
 
 
-@app.get("/api/packs/{slug}", response_model=StudyPack)
+@app.get("/api/packs/{slug}", response_model=StudyPack, dependencies=[Depends(require_access_key)])
 def get_pack(slug: str) -> StudyPack:
     return _find_pack(slug)
 
 
-@app.post("/api/packs/generate", response_model=StudyPack)
+@app.post("/api/packs/generate", response_model=StudyPack, dependencies=[Depends(require_access_key)])
 def generate_pack(req: GeneratePackRequest) -> StudyPack:
     if not os.getenv("GOOGLE_API_KEY", "").strip():
         raise HTTPException(
@@ -254,13 +375,13 @@ def generate_pack(req: GeneratePackRequest) -> StudyPack:
 
     try:
         pack = generate_study_pack(req.topic.strip(), hits)
-        export_study_pack(pack, LEARNING_DIR)
+        _save_study_pack(pack)
         return pack
     except Exception as exc:  # noqa: BLE001
         raise HTTPException(status_code=503, detail=str(exc)) from exc
 
 
-@app.post("/api/qa", response_model=GroundedAnswer)
+@app.post("/api/qa", response_model=GroundedAnswer, dependencies=[Depends(require_access_key)])
 def qa_search(req: QARequest) -> GroundedAnswer:
     kw_index = _get_bm25_index()
     vector_store = None
@@ -284,34 +405,34 @@ def qa_search(req: QARequest) -> GroundedAnswer:
     )
 
 
-@app.get("/api/progress", response_model=LearningProgress)
+@app.get("/api/progress", response_model=LearningProgress, dependencies=[Depends(require_access_key)])
 def get_progress() -> LearningProgress:
-    return load_progress(PROGRESS_PATH)
+    return _read_progress()
 
 
-@app.post("/api/progress/case", response_model=LearningProgress)
+@app.post("/api/progress/case", response_model=LearningProgress, dependencies=[Depends(require_access_key)])
 def complete_case(req: CaseProgressRequest) -> LearningProgress:
-    progress = load_progress(PROGRESS_PATH)
+    progress = _read_progress()
     progress.mark_case_completed(req.case_key)
-    save_progress(progress, PROGRESS_PATH)
+    _write_progress(progress)
     return progress
 
 
-@app.post("/api/progress/flashcard", response_model=LearningProgress)
+@app.post("/api/progress/flashcard", response_model=LearningProgress, dependencies=[Depends(require_access_key)])
 def update_flashcard(req: FlashcardProgressRequest) -> LearningProgress:
-    progress = load_progress(PROGRESS_PATH)
+    progress = _read_progress()
     progress.set_flashcard_status(req.card_key, mastered=req.mastered)
-    save_progress(progress, PROGRESS_PATH)
+    _write_progress(progress)
     return progress
 
 
-@app.post("/api/progress/quiz")
+@app.post("/api/progress/quiz", dependencies=[Depends(require_access_key)])
 def submit_quiz(req: QuizProgressRequest) -> dict:
     if req.score > req.total:
         raise HTTPException(status_code=400, detail="score cannot exceed total.")
-    progress = load_progress(PROGRESS_PATH)
+    progress = _read_progress()
     attempt: QuizAttempt = progress.record_quiz_attempt(req.slug, req.score, req.total)
-    save_progress(progress, PROGRESS_PATH)
+    _write_progress(progress)
     return {
         "attempt": attempt.model_dump(mode="json"),
         "best_score": progress.best_quiz_score(req.slug),

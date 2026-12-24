@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Noto_Naskh_Arabic } from "next/font/google";
 import "./globals.css";
+import { AuthGate } from "@/components/AuthGate";
 import { PackProvider } from "@/components/PackContext";
 import { Sidebar } from "@/components/Sidebar";
 
@@ -24,12 +25,14 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${inter.variable} ${notoUrdu.variable}`}>
       <body className="flex min-h-screen font-sans antialiased">
-        <PackProvider>
-          <Sidebar />
-          <main className="flex-1 overflow-y-auto px-8 py-8">
-            <div className="mx-auto max-w-5xl">{children}</div>
-          </main>
-        </PackProvider>
+        <AuthGate>
+          <PackProvider>
+            <Sidebar />
+            <main className="flex-1 overflow-y-auto px-8 py-8">
+              <div className="mx-auto max-w-5xl">{children}</div>
+            </main>
+          </PackProvider>
+        </AuthGate>
       </body>
     </html>
   );

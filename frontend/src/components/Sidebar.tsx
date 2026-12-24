@@ -10,8 +10,10 @@ import {
   HelpCircle,
   LayoutDashboard,
   Layers,
+  Lock,
   Sparkles,
 } from "lucide-react";
+import { useAuth } from "./AuthGate";
 import { usePackContext } from "./PackContext";
 
 const NAV_ITEMS = [
@@ -28,6 +30,7 @@ const NAV_ITEMS = [
 export function Sidebar() {
   const pathname = usePathname();
   const { packs, activeSlug, setActiveSlug, error } = usePackContext();
+  const { authRequired, lockApp } = useAuth();
 
   return (
     <aside className="flex w-72 shrink-0 flex-col border-r border-slate-200 bg-white">
@@ -83,6 +86,16 @@ export function Sidebar() {
           <p className="text-xs text-slate-400">
             {error ? "Backend offline" : "No study packs yet"}
           </p>
+        )}
+
+        {authRequired && (
+          <button
+            onClick={lockApp}
+            className="mt-3 flex w-full items-center justify-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1.5 text-xs font-medium text-slate-600 hover:bg-slate-100 hover:text-slate-900"
+          >
+            <Lock className="h-3.5 w-3.5" />
+            Lock Hub
+          </button>
         )}
       </div>
     </aside>
