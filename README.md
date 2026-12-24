@@ -11,9 +11,7 @@ An AI-powered **educational** learning platform for mastering Pakistan's Income 
 - **Phase 1 — Document Intelligence (`src/tax_lab/ingestion/`, `parser/`, `reporting/`):** Extracts text (PyMuPDF + optional Tesseract OCR fallback) and tables (`pdfplumber`), identifies Chapters/Parts/Divisions/Sections/Rules/Schedules, preserves 1-indexed PDF page references, and outputs JSONL + extraction quality reports.
 - **Phase 2 — Hybrid RAG & Citation Engine (`src/tax_lab/rag/`):** Combines local BM25 + exact-citation boosting (`Section X`, `Rule Y`, `Nth Schedule`) with **Neon Postgres + PgVector** semantic search (`GoogleGenAIEmbedding`, 768 dims). Strictly separates `[STATUTORY LAW]` from `[NON-STATUTORY SUMMARY]` (KPMG/WHT Card).
 - **Phase 3 — Learning Content Engine (`src/tax_lab/learning/`):** Generates citation-verified **Study Packs** containing Detailed Legal Notes, Simple English, **Urdu (`اردو`)** explanations, legal terminology, comparison tables, section-by-section analysis, **maximum Mermaid decision trees**, Beginner/Intermediate/Advanced case studies, flashcards, and MCQs/assessments.
-- **Phase 4 — Learning Dashboard:**
-  - **Next.js 15 Frontend (`frontend/`)** + **FastAPI Backend (`src/tax_lab/api/main.py`)** (recommended)
-  - **Streamlit Backup UI (`app.py`)**
+- **Phase 4 — Learning Dashboard:** **Next.js 15 Frontend (`frontend/`)** + **FastAPI Backend (`src/tax_lab/api/main.py`)**
 
 ---
 
