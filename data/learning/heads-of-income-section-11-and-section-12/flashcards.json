@@ -1,0 +1,104 @@
+[
+  {
+    "card_id": "fc-1",
+    "kind": "definition",
+    "front": "What are the five heads of income under Section 11?",
+    "back": "1. Salary\n2. Income from Property\n3. Income from Business\n4. Capital Gains\n5. Income from Other Sources",
+    "mnemonic_or_tip": "Remember: 'SP-BCO' (Salary, Property, Business, Capital gains, Other sources).",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-2",
+    "kind": "section_recall",
+    "front": "Which section of the Income Tax Ordinance, 2001 governs the head 'Salary'?",
+    "back": "Section 12.",
+    "mnemonic_or_tip": "Sec. 12 = 12 months of salary!",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:6:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. II",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-3",
+    "kind": "concept",
+    "front": "Does 'Salary' under Section 12 include perquisites that are not convertible to money?",
+    "back": "Yes, Section 12(2)(b) expressly includes any perquisite, whether convertible to money or not.",
+    "mnemonic_or_tip": "Cash or kind—both can be taxable perquisites.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-4",
+    "kind": "definition",
+    "front": "What is the statutory rule regarding fixed monthly allowances under Section 12?",
+    "back": "An allowance paid in monthly salary on a fixed basis or percentage does not qualify as solely expended in the performance of duties and is therefore taxable.",
+    "mnemonic_or_tip": "Fixed monthly = taxable salary.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-5",
+    "kind": "section_recall",
+    "front": "What does Section 11 of the Ordinance deal with?",
+    "back": "Heads of income for the imposition of tax and computation of total income.",
+    "mnemonic_or_tip": "Section 11 sets the 11-style lineup of the 5 income categories.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-6",
+    "kind": "mnemonic",
+    "front": "What is included in 'Salary' under Section 12(2)?",
+    "back": "Pay, wages, remuneration, leave pay, overtime, bonuses, commissions, fees, gratuity, perquisites, allowances, and reimbursed personal expenditures.",
+    "mnemonic_or_tip": "Think 'P-B-A-R': Pay, Bonuses, Allowances, Re-imbursements.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

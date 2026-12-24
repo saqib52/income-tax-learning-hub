@@ -1,0 +1,89 @@
+[
+  {
+    "case_id": "case-1",
+    "title": "The Surcharge Adjustment",
+    "difficulty": "beginner",
+    "scenario": "A taxpayer was charged a default surcharge on a tax demand of 500k. Later, an appellate order reduced the tax demand to 300k.",
+    "questions": [
+      "What happens to the default surcharge?"
+    ],
+    "relevant_provisions": [
+      "Section 205A"
+    ],
+    "hints": [
+      "Look at the consequence of tax reduction on surcharge."
+    ],
+    "detailed_solution": "Under Section 205A, the default surcharge must be reduced proportionally to the reduction in the tax amount.",
+    "incorrect_approaches": [
+      "Assuming the surcharge remains fixed at the original amount."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:XII:333:c7",
+        "citation_path": "ITO-2001 > Sch. TENTH > Ch. X > Pt. XII",
+        "page_start": 444,
+        "page_end": 448,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-2",
+    "title": "The Shell Company",
+    "difficulty": "intermediate",
+    "scenario": "A company creates a subsidiary in a different city with no staff or office, solely to claim a tax deduction. The Commissioner investigates.",
+    "questions": [
+      "Can the Commissioner ignore this entity?"
+    ],
+    "relevant_provisions": [
+      "Section 109"
+    ],
+    "hints": [
+      "Does the entity have economic substance?"
+    ],
+    "detailed_solution": "Yes, under Section 109(1)(d), the Commissioner can disregard an entity that lacks economic or commercial substance if it was created as part of a tax avoidance scheme.",
+    "incorrect_approaches": [
+      "Assuming the entity is valid just because it is registered."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-3",
+    "title": "External Law Exemption",
+    "difficulty": "advanced",
+    "scenario": "A taxpayer claims a tax reduction based on a provincial law that is not mentioned in the Income Tax Ordinance, 2001.",
+    "questions": [
+      "Is this reduction valid?"
+    ],
+    "relevant_provisions": [
+      "Section 54"
+    ],
+    "hints": [
+      "Does the Ordinance allow exemptions from other laws?"
+    ],
+    "detailed_solution": "No. Section 54 states that no provision in any other law providing for a reduction in tax liability shall have legal effect unless also provided for in the Income Tax Ordinance, 2001.",
+    "incorrect_approaches": [
+      "Assuming provincial laws override federal tax law."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:VII:153:c12",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. VII",
+        "page_start": 119,
+        "page_end": 128,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

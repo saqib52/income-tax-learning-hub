@@ -1,0 +1,104 @@
+[
+  {
+    "card_id": "fc-1",
+    "kind": "definition",
+    "front": "What is a Tax Avoidance Scheme?",
+    "back": "A transaction where one of the main purposes is the avoidance or reduction of tax liability.",
+    "mnemonic_or_tip": "Think 'Artificial Purpose'.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-2",
+    "kind": "section_recall",
+    "front": "Which section deals with reduction in default surcharge?",
+    "back": "Section 205A.",
+    "mnemonic_or_tip": "205 is default, 205A is the reduction.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:XII:333:c7",
+        "citation_path": "ITO-2001 > Sch. TENTH > Ch. X > Pt. XII",
+        "page_start": 444,
+        "page_end": 448,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-3",
+    "kind": "concept",
+    "front": "Can other laws grant tax reductions?",
+    "back": "No, unless the reduction is also provided for in the Income Tax Ordinance, 2001.",
+    "mnemonic_or_tip": "The Ordinance is the supreme authority for income tax.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:VII:153:c12",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. VII",
+        "page_start": 119,
+        "page_end": 128,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-4",
+    "kind": "definition",
+    "front": "What does 'Recharacterisation' mean in Sec 109?",
+    "back": "The Commissioner can change the legal classification of a transaction if it is a tax avoidance scheme.",
+    "mnemonic_or_tip": "Look past the form to the substance.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-5",
+    "kind": "concept",
+    "front": "What is the scope of 'Tax Reduction' in Sec 109(3)?",
+    "back": "It includes reduction, avoidance, deferral of tax, or increase in a refund.",
+    "mnemonic_or_tip": "RAD-R: Reduction, Avoidance, Deferral, Refund.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-6",
+    "kind": "concept",
+    "front": "What happens if a transaction lacks economic substance?",
+    "back": "The Commissioner can disregard the transaction under Section 109.",
+    "mnemonic_or_tip": "Substance over form.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

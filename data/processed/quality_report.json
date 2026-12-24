@@ -1,0 +1,104 @@
+[
+  {
+    "source_id": "ito-2001",
+    "file_name": "2026724177725705IncomeTaxOrdinanace2001.pdf",
+    "document_type": "ordinance",
+    "tax_year": null,
+    "total_pages": 839,
+    "pages_with_text": 839,
+    "empty_pages": 0,
+    "scanned_candidate_pages": 0,
+    "ocr_pages_succeeded": 0,
+    "ocr_pages_failed": 0,
+    "total_characters": 2055271,
+    "table_count": 0,
+    "unit_counts": {
+      "part": 122,
+      "chapter": 28,
+      "division": 92,
+      "schedule": 29,
+      "section": 227
+    },
+    "orphan_text_chars": 86,
+    "orphan_text_ratio": 0.0,
+    "sample_citations": [
+      "ITO-2001 > Pt. I",
+      "ITO-2001 > Ch. 1",
+      "ITO-2001 > Ch. II",
+      "ITO-2001 > Ch. III",
+      "ITO-2001 > Ch. III > Pt. I",
+      "ITO-2001 > Ch. III > Pt. II",
+      "ITO-2001 > Ch. III > Pt. III",
+      "ITO-2001 > Ch. III > Pt. IV"
+    ],
+    "warnings": [],
+    "elapsed_seconds": 2.49
+  },
+  {
+    "source_id": "itr-2002",
+    "file_name": "20269211394336470IncomeTaxRules2002.pdf",
+    "document_type": "rules",
+    "tax_year": null,
+    "total_pages": 1198,
+    "pages_with_text": 1198,
+    "empty_pages": 0,
+    "scanned_candidate_pages": 0,
+    "ocr_pages_succeeded": 0,
+    "ocr_pages_failed": 0,
+    "total_characters": 971662,
+    "table_count": 0,
+    "unit_counts": {
+      "part": 24,
+      "division": 14,
+      "chapter": 2,
+      "schedule": 4,
+      "rule": 143
+    },
+    "orphan_text_chars": 121,
+    "orphan_text_ratio": 0.0001,
+    "sample_citations": [
+      "ITR-2002 > Pt. II",
+      "ITR-2002 > Pt. IV",
+      "ITR-2002 > Pt. I",
+      "ITR-2002 > Pt. I > Div. I",
+      "ITR-2002 > Pt. I > Div. II",
+      "ITR-2002 > Pt. I > Div. III",
+      "ITR-2002 > Pt. II",
+      "ITR-2002 > Pt. II > Div. I"
+    ],
+    "warnings": [],
+    "elapsed_seconds": 2.16
+  },
+  {
+    "source_id": "wht-card-ty-2027",
+    "file_name": "Withholding_Tax_Collection_Deduction_TY-2027.pdf.coredownload.inline.pdf.pdf",
+    "document_type": "kpmg_card",
+    "tax_year": "TY-2027",
+    "total_pages": 28,
+    "pages_with_text": 28,
+    "empty_pages": 0,
+    "scanned_candidate_pages": 0,
+    "ocr_pages_succeeded": 0,
+    "ocr_pages_failed": 0,
+    "total_characters": 64896,
+    "table_count": 0,
+    "unit_counts": {
+      "page_block": 28,
+      "kpmg_section": 11
+    },
+    "orphan_text_chars": 0,
+    "orphan_text_ratio": 0.0,
+    "sample_citations": [
+      "WHT-CARD-TY-2027 > p. 1",
+      "WHT-CARD-TY-2027 > p.1 (p. 1)",
+      "WHT-CARD-TY-2027 > p. 2",
+      "WHT-CARD-TY-2027 > p. 3",
+      "WHT-CARD-TY-2027 > p.3 (p. 3)",
+      "WHT-CARD-TY-2027 > p. 4",
+      "WHT-CARD-TY-2027 > p. 5",
+      "WHT-CARD-TY-2027 > p. 6"
+    ],
+    "warnings": [],
+    "elapsed_seconds": 0.22
+  }
+]

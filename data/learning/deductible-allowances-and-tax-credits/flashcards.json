@@ -1,0 +1,112 @@
+[
+  {
+    "card_id": "fc-1",
+    "kind": "definition",
+    "front": "What is a Deductible Allowance in ITO-2001?",
+    "back": "An amount deducted from a person's total income under Part IX to determine taxable income.",
+    "mnemonic_or_tip": "Allowances reduce Income; Credits reduce Tax.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:IX:17:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. IX",
+        "page_start": 4,
+        "page_end": 4,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-2",
+    "kind": "section_recall",
+    "front": "Which section governs Zakat as a deductible allowance?",
+    "back": "Section 60 of the Income Tax Ordinance, 2001.",
+    "mnemonic_or_tip": "Think Section 60 for Zakat.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-3",
+    "kind": "concept",
+    "front": "Can unabsorbed Zakat allowance be carried forward?",
+    "back": "No. Section 60(3) states it cannot be refunded, carried forward, or carried back.",
+    "mnemonic_or_tip": "Use it in the tax year or lose it.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-4",
+    "kind": "section_recall",
+    "front": "What is the taxable income threshold for Education Expense Allowance under Section 60D?",
+    "back": "Taxable income must be less than one and a half million rupees (1.5 million PKR).",
+    "mnemonic_or_tip": "1.5M limit for education allowance.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c2",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-5",
+    "kind": "definition",
+    "front": "What formula is used to compute the charitable donation tax credit under Section 61?",
+    "back": "(A / B) x C, where A is tax assessed, B is taxable income, and C is the lesser of donations or statutory limit.",
+    "mnemonic_or_tip": "ABC formula for donations.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:61:161:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. X > Sec. 61",
+        "page_start": 139,
+        "page_end": 150,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-6",
+    "kind": "concept",
+    "front": "What is the difference in impact between a Deductible Allowance and a Tax Credit?",
+    "back": "Deductible Allowance reduces taxable income; Tax Credit reduces final tax liability directly.",
+    "mnemonic_or_tip": "Allowance = Income reduction; Credit = Tax reduction.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:IX:17:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. IX",
+        "page_start": 4,
+        "page_end": 4,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:pt:X:18:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. X",
+        "page_start": 4,
+        "page_end": 5,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

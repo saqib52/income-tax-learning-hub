@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+.font-urdu-rtl {
+  direction: rtl;
+  text-align: right;
+  font-family: var(--font-urdu), "Noto Naskh Arabic", Tahoma, sans-serif;
+  line-height: 2.05;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}

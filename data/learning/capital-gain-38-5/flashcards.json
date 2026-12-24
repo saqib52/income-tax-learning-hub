@@ -1,0 +1,104 @@
+[
+  {
+    "card_id": "fc-1",
+    "kind": "definition",
+    "front": "What does Section 38(5) of the Income Tax Ordinance, 2001 deal with?",
+    "back": "It specifies six categories of capital assets on which NO loss shall be recognized under the Ordinance upon disposal.",
+    "mnemonic_or_tip": "Remember: Art, Jewellery, Rare Books, Stamps, Coins, Antiques = NO LOSS RECOGNITION.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-2",
+    "kind": "concept",
+    "front": "List the six assets enumerated under Section 38(5).",
+    "back": "(a) Painting, sculpture, drawing or other work of art;\n(b) Jewellery;\n(c) Rare manuscript, folio or book;\n(d) Postage stamp or first day cover;\n(e) Coin or medallion;\n(f) Antique.",
+    "mnemonic_or_tip": "Mnemonic: 'P-J-R-P-C-A' (Painting, Jewellery, Rare book, Postage stamp, Coin, Antique).",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-3",
+    "kind": "section_recall",
+    "front": "What formula is prescribed under Section 38(3) for computing capital loss?",
+    "back": "Formula: A - B\nWhere:\nA = Cost of the asset;\nB = Consideration received on disposal.",
+    "mnemonic_or_tip": "Loss = Cost (A) minus Consideration (B).",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-4",
+    "kind": "concept",
+    "front": "What does Section 38(2) state regarding loss deduction?",
+    "back": "No loss shall be deducted on the disposal of a capital asset where a gain on the disposal of such asset would NOT be chargeable to tax.",
+    "mnemonic_or_tip": "No tax on gain = No deduction for loss!",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-5",
+    "kind": "section_recall",
+    "front": "Which sub-section of Section 38 dictates how component 'A' (Cost) in the loss formula is determined?",
+    "back": "Section 38(4), which states that sub-section (4) of Section 37 shall apply in determining component A of the formula.",
+    "mnemonic_or_tip": "38(4) points to 37(4) for Cost (A).",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-6",
+    "kind": "mnemonic",
+    "front": "If an investor sells an antique painting at a loss, can they set it off against gains from selling stocks?",
+    "back": "No. Under Section 38(5)(a), losses on paintings/art works are NOT recognized under the Ordinance.",
+    "mnemonic_or_tip": "Art loss is completely dead for tax purposes.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

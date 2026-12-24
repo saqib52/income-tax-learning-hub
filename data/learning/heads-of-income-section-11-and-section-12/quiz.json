@@ -1,0 +1,117 @@
+[
+  {
+    "question_id": "q-1",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "How many heads of income are established under Section 11 of the Income Tax Ordinance, 2001?",
+    "options": [
+      "A) Three",
+      "B) Four",
+      "C) Five",
+      "D) Six"
+    ],
+    "correct_answer": "C) Five",
+    "explanation": "Section 11 classifies all income into five heads: Salary, Income from Property, Income from Business, Capital Gains, and Income from Other Sources.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-2",
+    "question_type": "mcq",
+    "difficulty": "intermediate",
+    "prompt": "Which of the following is NOT excluded from the definition of an allowance solely expended in the performance of duties under Section 12?",
+    "options": [
+      "A) Allowance paid in monthly salary on a fixed basis",
+      "B) Allowance paid as a percentage of salary",
+      "C) Allowance wholly, exclusively, and actually spent on behalf of the employer",
+      "D) Allowance not wholly spent on behalf of the employer"
+    ],
+    "correct_answer": "C) Allowance wholly, exclusively, and actually spent on behalf of the employer",
+    "explanation": "The Explanation to Section 12(2)(c) clarifies that allowances paid on a fixed monthly basis/percentage or not wholly spent on behalf of the employer are NOT exempt, meaning an allowance genuinely and wholly spent on behalf of the employer is properly excluded.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-3",
+    "question_type": "scenario",
+    "difficulty": "beginner",
+    "prompt": "An employee receives a non-monetary perquisite from their employer. Under Section 12(2)(b), how is this treated?",
+    "options": [
+      "A) Completely exempt because it is not cash",
+      "B) Chargeable to tax under the head 'Salary' whether convertible to money or not",
+      "C) Taxable only under Capital Gains",
+      "D) Taxable only if converted to money within the tax year"
+    ],
+    "correct_answer": "B) Chargeable to tax under the head 'Salary' whether convertible to money or not",
+    "explanation": "Section 12(2)(b) expressly includes any perquisite, whether convertible to money or not, as taxable salary.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-4",
+    "question_type": "short_answer",
+    "difficulty": "intermediate",
+    "prompt": "List the five heads of income mandated by Section 11 of the Income Tax Ordinance, 2001.",
+    "options": [],
+    "correct_answer": "1. Salary, 2. Income from Property, 3. Income from Business, 4. Capital Gains, 5. Income from Other Sources.",
+    "explanation": "Section 11(1) explicitly lists these five heads for the imposition of tax and computation of total income.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-5",
+    "question_type": "mcq",
+    "difficulty": "advanced",
+    "prompt": "According to Section 12(2), what types of receipts from employment are chargeable under the head 'Salary'?",
+    "options": [
+      "A) Only revenue nature receipts",
+      "B) Only capital nature receipts",
+      "C) Any amount received whether of a revenue or capital nature",
+      "D) Only monthly basic pay and cost of living allowances"
+    ],
+    "correct_answer": "C) Any amount received whether of a revenue or capital nature",
+    "explanation": "Section 12(2) states that salary means any amount received by an employee from any employment, whether of a revenue or capital nature.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

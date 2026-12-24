@@ -1,0 +1,113 @@
+[
+  {
+    "question_id": "q-1",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "Under which section is the default surcharge reduced if the tax is reduced?",
+    "options": [
+      "A) Section 205",
+      "B) Section 205A",
+      "C) Section 109",
+      "D) Section 54"
+    ],
+    "correct_answer": "B) Section 205A",
+    "explanation": "Section 205A specifically provides for the reduction of default surcharge consequential to the reduction in tax.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:XII:333:c7",
+        "citation_path": "ITO-2001 > Sch. TENTH > Ch. X > Pt. XII",
+        "page_start": 444,
+        "page_end": 448,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-2",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "Can a provincial law grant a tax exemption not mentioned in the Income Tax Ordinance, 2001?",
+    "options": [
+      "A) Yes",
+      "B) No"
+    ],
+    "correct_answer": "B) No",
+    "explanation": "Section 54 states that no provision in any other law shall have legal effect unless also provided for in the Ordinance.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:VII:153:c12",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. VII",
+        "page_start": 119,
+        "page_end": 128,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-3",
+    "question_type": "mcq",
+    "difficulty": "intermediate",
+    "prompt": "What is the primary criteria for the Commissioner to disregard a transaction under Section 109?",
+    "options": [
+      "A) It is too complex",
+      "B) It is part of a tax avoidance scheme",
+      "C) It was done in a different tax year",
+      "D) It was done by a foreign entity"
+    ],
+    "correct_answer": "B) It is part of a tax avoidance scheme",
+    "explanation": "Section 109 empowers the Commissioner to disregard transactions that are part of a tax avoidance scheme.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-4",
+    "question_type": "short_answer",
+    "difficulty": "intermediate",
+    "prompt": "Define 'Tax Avoidance Scheme' as per Section 109.",
+    "options": [],
+    "correct_answer": "A transaction where one of the main purposes is the avoidance or reduction of any person’s liability to tax under the Ordinance.",
+    "explanation": "This is the statutory definition provided in Section 109(2).",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-5",
+    "question_type": "mcq",
+    "difficulty": "advanced",
+    "prompt": "Does 'reduction in tax liability' include tax deferral?",
+    "options": [
+      "A) Yes",
+      "B) No"
+    ],
+    "correct_answer": "A) Yes",
+    "explanation": "Section 109(3) explicitly includes reduction, avoidance, or deferral of tax in the definition of tax liability reduction.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:109:232:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTH > Ch. VIII > Sec. 109",
+        "page_start": 227,
+        "page_end": 230,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

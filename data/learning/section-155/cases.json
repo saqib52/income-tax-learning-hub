@@ -1,0 +1,122 @@
+[
+  {
+    "case_id": "case-1",
+    "title": "Individual Property Rent Withholding",
+    "difficulty": "beginner",
+    "scenario": "An individual rents out a commercial shop and receives a gross annual rent of Rs. 300,000. The tenant wants to know the applicable withholding tax requirement under Section 155.",
+    "questions": [
+      "What is the applicable tax rate bracket for an individual receiving Rs. 300,000 gross rent?",
+      "How is the tax calculated?"
+    ],
+    "relevant_provisions": [
+      "Section 155",
+      "First Schedule, Part III, Division V"
+    ],
+    "hints": [
+      "Check the individual and association of persons tax table for rent exceeding Rs. 150,000 but not exceeding Rs. 400,000."
+    ],
+    "detailed_solution": "Since the gross rent of Rs. 300,000 exceeds Rs. 150,000 but does not exceed Rs. 400,000, the tax rate is 5 percent of the gross amount exceeding Rs. 150,000. Calculation: (300,000 - 150,000) * 5% = Rs. 7,500.",
+    "incorrect_approaches": [
+      "Applying the company tax rate to an individual landlord.",
+      "Applying tax on the entire Rs. 300,000 without subtracting the Rs. 150,000 threshold."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-2",
+    "title": "Company Property Rent Slabs",
+    "difficulty": "intermediate",
+    "scenario": "A registered corporate entity owns a building and leases it out, receiving a gross annual rent of Rs. 800,000. The tenant is responsible for deducting tax under Section 155.",
+    "questions": [
+      "Which tax schedule applies to a company receiving rent?",
+      "What is the tax deduction amount?"
+    ],
+    "relevant_provisions": [
+      "Section 155",
+      "First Schedule, Part III, Division V (Company Rates)"
+    ],
+    "hints": [
+      "Look at the company rent table where rent exceeds Rs. 400,000 but does not exceed Rs. 1,000,000."
+    ],
+    "detailed_solution": "For a company where gross rent exceeds Rs. 400,000 but does not exceed Rs. 1,000,000, the rate is Rs. 20,000 plus 7.5 percent of the gross amount exceeding Rs. 400,000. Calculation: Rs. 20,000 + (800,000 - 400,000) * 7.5% = 20,000 + 30,000 = Rs. 50,000.",
+    "incorrect_approaches": [
+      "Using individual tax exemptions for a company.",
+      "Applying a flat 5% on the entire Rs. 800,000."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-3",
+    "title": "Low Rent Threshold Evaluation",
+    "difficulty": "advanced",
+    "scenario": "An association of persons (AOP) rents out a small storage facility for an annual gross rent of Rs. 120,000. The tenant deducts 5% tax from the payment.",
+    "questions": [
+      "Was the tenant correct in deducting tax under Section 155?",
+      "What is the correct statutory tax treatment?"
+    ],
+    "relevant_provisions": [
+      "Section 155",
+      "First Schedule, Part III, Division V"
+    ],
+    "hints": [
+      "Check the threshold for individuals and AOPs where gross rent does not exceed Rs. 150,000."
+    ],
+    "detailed_solution": "The tenant was incorrect. For individuals and AOPs, where the gross amount of rent does not exceed Rs. 150,000, the rate of tax to be deducted is Nil. No tax deduction should have been made.",
+    "incorrect_approaches": [
+      "Assuming all rent payments are subject to mandatory tax deduction regardless of amount.",
+      "Applying company rates to an AOP."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

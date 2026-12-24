@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: pakistan-tax-learning-lab-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: uvicorn tax_lab.api.main:app --app-dir src --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.0"
+      - key: DATABASE_URL
+        sync: false
+      - key: GOOGLE_API_KEY
+        sync: false
+      - key: PGVECTOR_TABLE
+        value: tax_lab_chunks
+      - key: PGVECTOR_EMBED_DIM
+        value: "768"
+      - key: PGVECTOR_SCHEMA
+        value: public
+      - key: GEMINI_LLM_MODEL
+        value: gemini-3.5-flash
+      - key: ALLOWED_ORIGINS
+        sync: false

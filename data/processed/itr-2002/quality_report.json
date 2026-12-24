@@ -1,0 +1,35 @@
+{
+  "source_id": "itr-2002",
+  "file_name": "20269211394336470IncomeTaxRules2002.pdf",
+  "document_type": "rules",
+  "tax_year": null,
+  "total_pages": 1198,
+  "pages_with_text": 1198,
+  "empty_pages": 0,
+  "scanned_candidate_pages": 0,
+  "ocr_pages_succeeded": 0,
+  "ocr_pages_failed": 0,
+  "total_characters": 971662,
+  "table_count": 0,
+  "unit_counts": {
+    "part": 24,
+    "division": 14,
+    "chapter": 2,
+    "schedule": 4,
+    "rule": 143
+  },
+  "orphan_text_chars": 121,
+  "orphan_text_ratio": 0.0001,
+  "sample_citations": [
+    "ITR-2002 > Pt. II",
+    "ITR-2002 > Pt. IV",
+    "ITR-2002 > Pt. I",
+    "ITR-2002 > Pt. I > Div. I",
+    "ITR-2002 > Pt. I > Div. II",
+    "ITR-2002 > Pt. I > Div. III",
+    "ITR-2002 > Pt. II",
+    "ITR-2002 > Pt. II > Div. I"
+  ],
+  "warnings": [],
+  "elapsed_seconds": 2.16
+}

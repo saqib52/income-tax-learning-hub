@@ -1,0 +1,570 @@
+{
+  "slug": "heads-of-income-section-11-and-section-12",
+  "topic": "Heads of Income - Section 11 and Section 12",
+  "generated_at": "2026-12-20T17:29:59.702981Z",
+  "generation_mode": "gemini",
+  "notes": {
+    "topic_title": "Heads of Income - Section 11 and Section 12",
+    "detailed_notes": "Under Section 11 of the Income Tax Ordinance, 2001, for the purposes of the imposition of tax and the computation of total income, all income must be classified under five heads: Salary, Income from Property, Income from Business, Capital Gains, and Income from Other Sources. Section 12 governs the head 'Salary', stating that any salary received by an employee in a tax year, other than exempt salary, is chargeable to tax under this head. Salary includes pay, wages, perquisites, allowances (with specific exceptions for amounts solely expended in the performance of duties), and reimbursed expenditures.",
+    "simple_english_overview": "Pakistan's tax law organizes all earnings into five buckets or 'heads of income' to calculate total income. Section 11 lists these five categories. Section 12 focuses specifically on the 'Salary' head, explaining what forms of employee remuneration—such as basic pay, bonuses, allowances, perquisites, and company-provided utilities or vehicles—are taxable.",
+    "urdu_overview": "پاکستان انکم ٹیکس آرڈیننس 2001 کے سیکشن 11 کے تحت تمام آمدنی کو پانچ حصوں یا 'ہیڈز' میں تقسیم کیا گیا ہے: تنخواہ (Salary)، جائیداد سے آمدنی، کاروبار سے آمدنی، کیپिटल گینز، اور دیگر ذرائع سے آمدنی۔ سیکشن 12 خصوصی طور پر 'تنخواہ' (Salary) کے ہیڈ کا احاطہ کرتا ہے اور بتاتا ہے کہ ملازم کو ملنے والی تنخواہ، الاؤنسز، اور مراعات پر کس طرح ٹیکس لاگو ہوتا ہے۔",
+    "legal_terminology": [
+      {
+        "term": "Heads of Income",
+        "definition_english": "The statutory classification of all taxable income into five distinct categories under Section 11 for the imposition of tax and computation of total income.",
+        "definition_urdu": "ٹیکس کے نفاذ اور کل آمدنی کے حساب کے لیے سیکشن 11 کے تحت تمام آمدنی کی پانچ مخصوص اقسام میں قانونی درجہ بندی۔",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:pt:I:143:c0",
+            "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+            "page_start": 66,
+            "page_end": 68,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      },
+      {
+        "term": "Salary",
+        "definition_english": "Any amount received by an employee from any employment, whether of a revenue or capital nature, including pay, wages, perquisites, allowances, and reimbursements.",
+        "definition_urdu": "کسی ملازم کی طرف سے ملازمت سے حاصل ہونے والی کوئی بھی رقم، خواہ وہ آمدنی ہو یا سرمائے کی نوعیت کی، جس میں تنخواہ، اجرت، مراعات، الاؤنسز اور اخراجات کی واپسی شامل ہے۔",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:pt:II:144:c0",
+            "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+            "page_start": 68,
+            "page_end": 76,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      },
+      {
+        "term": "Perquisite",
+        "definition_english": "Any benefit or amenity provided by an employer to an employee, whether convertible to money or not, subject to valuation rules under the Ordinance.",
+        "definition_urdu": "آجر کی طرف سے ملازم کو فراہم کردہ کوئی بھی فائدہ یا سہولت، خواہ وہ رقم میں تبدیل ہو سکے یا نہیں، جو آرڈیننس کے تحت تشخیصی قوانین کے تابع ہے۔",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:pt:II:144:c0",
+            "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+            "page_start": 68,
+            "page_end": 76,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      }
+    ],
+    "section_analyses": [
+      {
+        "section_number": "11",
+        "title": "Heads of Income",
+        "summary": "Mandates the classification of all income under five heads: Salary, Income from Property, Income from Business, Capital Gains, and Income from Other Sources.",
+        "simple_english": "Section 11 sets up the five pigeonholes or categories where all money earned by a taxpayer must be sorted before calculating total income.",
+        "urdu_explanation": "سیکشن 11 کے تحت تمام آمدنی کو پانچ زمروں میں تقسیم کیا جاتا ہے تاکہ کل آمدنی کا حساب لگایا جا سکے۔",
+        "key_conditions": [
+          "Classification is mandatory for tax imposition and computation of total income.",
+          "Must fall under one of the five specified statutory heads."
+        ],
+        "exceptions": [
+          "Exempt incomes are included in total income under Section 10 but are categorized appropriately."
+        ],
+        "example": "An individual earning a monthly salary and rental income must report them separately under 'Salary' and 'Income from Property'.",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:pt:I:143:c0",
+            "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+            "page_start": 66,
+            "page_end": 68,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      },
+      {
+        "section_number": "12",
+        "title": "Salary",
+        "summary": "Defines what constitutes salary income, including pay, wages, bonuses, perquisites, allowances, and reimbursed personal expenditures.",
+        "simple_english": "Section 12 details every monetary and non-monetary benefit an employee receives from their job that must be taxed as salary.",
+        "urdu_explanation": "سیکشن 12 وضاحت کرتا ہے کہ ملازم کو ملازمت سے ملنے والی ہر قسم کی رقم یا سہولت تنخواہ کے زمرے میں ٹیکس کے قابل ہے۔",
+        "key_conditions": [
+          "Amount must be received by an employee from employment.",
+          "Includes revenue or capital nature receipts."
+        ],
+        "exceptions": [
+          "Salary that is explicitly exempt from tax under the Ordinance.",
+          "Allowances solely expended in the performance of employee's duties (subject to statutory exclusions for fixed monthly allowances)."
+        ],
+        "example": "A fixed monthly medical allowance or bonus given by an employer to an employee forms part of taxable salary under Section 12.",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:pt:II:144:c0",
+            "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+            "page_start": 68,
+            "page_end": 76,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      }
+    ],
+    "comparison_tables": [
+      {
+        "title": "Comparison of Income Heads (Sec. 11)",
+        "headers": [
+          "Head of Income",
+          "Governing Concept",
+          "Typical Examples"
+        ],
+        "rows": [
+          [
+            "Salary (Sec. 12)",
+            "Employment relationship",
+            "Basic pay, bonuses, allowances, perquisites"
+          ],
+          [
+            "Income from Property",
+            "Ownership of building/land",
+            "Rent from commercial or residential buildings"
+          ],
+          [
+            "Income from Business",
+            "Commercial/trade activity",
+            "Profits from manufacturing, trading, or services"
+          ],
+          [
+            "Capital Gains",
+            "Disposal of capital assets",
+            "Gain on sale of shares, securities, or immovable property"
+          ],
+          [
+            "Income from Other Sources",
+            "Residual category",
+            "Dividends, royalty, winning from raffles/lotteries"
+          ]
+        ],
+        "sources": [
+          {
+            "chunk_id": "ito-2001:pt:I:143:c0",
+            "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+            "page_start": 66,
+            "page_end": 68,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      }
+    ],
+    "revision_summary": [
+      "All taxable income in Pakistan must be classified into 5 heads under Section 11.",
+      "The five heads are Salary, Income from Property, Income from Business, Capital Gains, and Income from Other Sources.",
+      "Section 12 specifically governs salary income, encompassing pay, wages, perquisites, and allowances.",
+      "Fixed monthly allowances or amounts not wholly and exclusively spent on duty do not qualify for the duty-expended allowance exclusion."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  "case_studies": [
+    {
+      "case_id": "case-1",
+      "title": "Classification of Employee Remuneration",
+      "difficulty": "beginner",
+      "scenario": "Mr. Ali is employed at a manufacturing firm in Lahore. During the tax year, he receives basic salary, a performance bonus, a fixed monthly utility allowance, and reimbursement of personal grocery bills.",
+      "questions": [
+        "Under which section and head of income should Mr. Ali's receipts be taxed?",
+        "Are the fixed monthly utility allowance and reimbursed grocery bills part of his taxable salary?"
+      ],
+      "relevant_provisions": [
+        "Section 11(1)(a)",
+        "Section 12(1)",
+        "Section 12(2)(c)",
+        "Section 12(2)(d)"
+      ],
+      "hints": [
+        "Check whether an employer-employee relationship exists.",
+        "Review statutory provisions regarding allowances and reimbursed personal expenses."
+      ],
+      "detailed_solution": "Mr. Ali's receipts arise from an employment relationship, so they fall under Section 11(1)(a) (Salary) and are governed by Section 12. Under Section 12(2), basic pay, performance bonus, allowances (including fixed utility allowances), and reimbursed personal expenditures (grocery bills) are all fully chargeable to tax under the head 'Salary'.",
+      "incorrect_approaches": [
+        "Treating the utility allowance as Income from Other Sources.",
+        "Excluding reimbursed grocery bills on the grounds that they are personal."
+      ],
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "case_id": "case-2",
+      "title": "Evaluating Duty-Expended Allowances",
+      "difficulty": "intermediate",
+      "scenario": "Ms. Fatima receives a travel allowance paid as a fixed percentage of her monthly salary to cover client visits. Additionally, she incurs travel expenses directly on behalf of her employer during official business trips, which are reimbursed.",
+      "questions": [
+        "Does the fixed monthly travel allowance qualify for exclusion under Section 12(2)(c)?",
+        "How is the reimbursement of travel expenses incurred on behalf of the employer treated?"
+      ],
+      "relevant_provisions": [
+        "Section 12(2)(c)",
+        "Section 12(2)(d)",
+        "Section 12 Explanation"
+      ],
+      "hints": [
+        "Read the statutory explanation regarding fixed monthly allowances.",
+        "Distinguish between expenditure incurred on behalf of the employer versus personal employee expenditure."
+      ],
+      "detailed_solution": "Under the Explanation to Section 12(2)(c), an allowance paid in monthly salary on a fixed basis or percentage does not qualify as an allowance solely expended in the performance of duties, so the fixed travel allowance is taxable. However, under Section 12(2)(d), expenditure incurred on behalf of the employer in the performance of duties and reimbursed/paid directly is excluded from salary.",
+      "incorrect_approaches": [
+        "Assuming any allowance labeled 'travel' is automatically tax-exempt.",
+        "Taxing official business expenses incurred directly on behalf of the employer."
+      ],
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "case_id": "case-3",
+      "title": "Multi-Head Income Classification Challenge",
+      "difficulty": "advanced",
+      "scenario": "Dr. Nauman is a salaried professor at a medical university. He also owns commercial property rented out to a bookstore, runs a private diagnostic clinic as a sole proprietor, and sold shares of a listed company yielding a capital gain.",
+      "questions": [
+        "How must Dr. Nauman classify and segregate his various streams of income under the Income Tax Ordinance, 2001?",
+        "Can his salary income be offset by business losses under a different head?"
+      ],
+      "relevant_provisions": [
+        "Section 11(1)",
+        "Section 11(2)",
+        "Section 12"
+      ],
+      "hints": [
+        "Identify how many heads of income apply to Dr. Nauman.",
+        "Recall that Section 11 classifies all income into five specific heads for computation."
+      ],
+      "detailed_solution": "Dr. Nauman's earnings must be classified across multiple heads pursuant to Section 11(1): University salary under 'Salary' (Sec. 12); rent from the bookstore under 'Income from Property'; clinic profits under 'Income from Business'; and share disposal gains under 'Capital Gains'. Each head is computed independently according to its specific statutory rules before arriving at total income.",
+      "incorrect_approaches": [
+        "Aggregating all earnings into a single miscellaneous income figure.",
+        "Treating rental income as part of business income without separate computation."
+      ],
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "card_id": "fc-1",
+      "kind": "definition",
+      "front": "What are the five heads of income under Section 11?",
+      "back": "1. Salary\n2. Income from Property\n3. Income from Business\n4. Capital Gains\n5. Income from Other Sources",
+      "mnemonic_or_tip": "Remember: 'SP-BCO' (Salary, Property, Business, Capital gains, Other sources).",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-2",
+      "kind": "section_recall",
+      "front": "Which section of the Income Tax Ordinance, 2001 governs the head 'Salary'?",
+      "back": "Section 12.",
+      "mnemonic_or_tip": "Sec. 12 = 12 months of salary!",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:6:c0",
+          "citation_path": "ITO-2001 > Ch. III > Pt. II",
+          "page_start": 2,
+          "page_end": 2,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-3",
+      "kind": "concept",
+      "front": "Does 'Salary' under Section 12 include perquisites that are not convertible to money?",
+      "back": "Yes, Section 12(2)(b) expressly includes any perquisite, whether convertible to money or not.",
+      "mnemonic_or_tip": "Cash or kind—both can be taxable perquisites.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-4",
+      "kind": "definition",
+      "front": "What is the statutory rule regarding fixed monthly allowances under Section 12?",
+      "back": "An allowance paid in monthly salary on a fixed basis or percentage does not qualify as solely expended in the performance of duties and is therefore taxable.",
+      "mnemonic_or_tip": "Fixed monthly = taxable salary.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-5",
+      "kind": "section_recall",
+      "front": "What does Section 11 of the Ordinance deal with?",
+      "back": "Heads of income for the imposition of tax and computation of total income.",
+      "mnemonic_or_tip": "Section 11 sets the 11-style lineup of the 5 income categories.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-6",
+      "kind": "mnemonic",
+      "front": "What is included in 'Salary' under Section 12(2)?",
+      "back": "Pay, wages, remuneration, leave pay, overtime, bonuses, commissions, fees, gratuity, perquisites, allowances, and reimbursed personal expenditures.",
+      "mnemonic_or_tip": "Think 'P-B-A-R': Pay, Bonuses, Allowances, Re-imbursements.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "diag-1",
+      "title": "Classification of Income Heads (Section 11)",
+      "diagram_type": "flowchart",
+      "mermaid_code": "flowchart TD\n  A[\"Total Income (Sec. 10)\"] --> B[\"All Income Classification (Sec. 11)\"]\n  B --> C1[\"Salary (Sec. 12)\"]\n  B --> C2[\"Income from Property\"]\n  B --> C3[\"Income from Business\"]\n  B --> C4[\"Capital Gains\"]\n  B --> C5[\"Income from Other Sources\"]",
+      "caption": "Shows how all income is segregated into five statutory heads under Section 11.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "diagram_id": "diag-2",
+      "title": "Taxability Decision Tree for Employee Allowances (Section 12)",
+      "diagram_type": "decision_tree",
+      "mermaid_code": "flowchart TD\n  A[\"Amount Received as Allowance\"] --> B{\"Paid on fixed monthly basis or %?\"}\n  B -- Yes --> C[\"Taxable under Head Salary (Sec. 12)\"]\n  B -- No --> D{\"Wholly, exclusively and actually spent on employer's duties?\"}\n  D -- Yes --> E[\"Exempt from Tax\"]\n  D -- No --> C",
+      "caption": "Decision tree illustrating when an employee allowance is taxable versus exempt under Section 12.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "quiz_questions": [
+    {
+      "question_id": "q-1",
+      "question_type": "mcq",
+      "difficulty": "beginner",
+      "prompt": "How many heads of income are established under Section 11 of the Income Tax Ordinance, 2001?",
+      "options": [
+        "A) Three",
+        "B) Four",
+        "C) Five",
+        "D) Six"
+      ],
+      "correct_answer": "C) Five",
+      "explanation": "Section 11 classifies all income into five heads: Salary, Income from Property, Income from Business, Capital Gains, and Income from Other Sources.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-2",
+      "question_type": "mcq",
+      "difficulty": "intermediate",
+      "prompt": "Which of the following is NOT excluded from the definition of an allowance solely expended in the performance of duties under Section 12?",
+      "options": [
+        "A) Allowance paid in monthly salary on a fixed basis",
+        "B) Allowance paid as a percentage of salary",
+        "C) Allowance wholly, exclusively, and actually spent on behalf of the employer",
+        "D) Allowance not wholly spent on behalf of the employer"
+      ],
+      "correct_answer": "C) Allowance wholly, exclusively, and actually spent on behalf of the employer",
+      "explanation": "The Explanation to Section 12(2)(c) clarifies that allowances paid on a fixed monthly basis/percentage or not wholly spent on behalf of the employer are NOT exempt, meaning an allowance genuinely and wholly spent on behalf of the employer is properly excluded.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-3",
+      "question_type": "scenario",
+      "difficulty": "beginner",
+      "prompt": "An employee receives a non-monetary perquisite from their employer. Under Section 12(2)(b), how is this treated?",
+      "options": [
+        "A) Completely exempt because it is not cash",
+        "B) Chargeable to tax under the head 'Salary' whether convertible to money or not",
+        "C) Taxable only under Capital Gains",
+        "D) Taxable only if converted to money within the tax year"
+      ],
+      "correct_answer": "B) Chargeable to tax under the head 'Salary' whether convertible to money or not",
+      "explanation": "Section 12(2)(b) expressly includes any perquisite, whether convertible to money or not, as taxable salary.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-4",
+      "question_type": "short_answer",
+      "difficulty": "intermediate",
+      "prompt": "List the five heads of income mandated by Section 11 of the Income Tax Ordinance, 2001.",
+      "options": [],
+      "correct_answer": "1. Salary, 2. Income from Property, 3. Income from Business, 4. Capital Gains, 5. Income from Other Sources.",
+      "explanation": "Section 11(1) explicitly lists these five heads for the imposition of tax and computation of total income.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:I:143:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+          "page_start": 66,
+          "page_end": 68,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-5",
+      "question_type": "mcq",
+      "difficulty": "advanced",
+      "prompt": "According to Section 12(2), what types of receipts from employment are chargeable under the head 'Salary'?",
+      "options": [
+        "A) Only revenue nature receipts",
+        "B) Only capital nature receipts",
+        "C) Any amount received whether of a revenue or capital nature",
+        "D) Only monthly basic pay and cost of living allowances"
+      ],
+      "correct_answer": "C) Any amount received whether of a revenue or capital nature",
+      "explanation": "Section 12(2) states that salary means any amount received by an employee from any employment, whether of a revenue or capital nature.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:pt:II:144:c0",
+          "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+          "page_start": 68,
+          "page_end": 76,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "total_references_checked": 26,
+    "valid_references": 26,
+    "invalid_references": [],
+    "mermaid_valid": true,
+    "mermaid_errors": [],
+    "warnings": []
+  }
+}

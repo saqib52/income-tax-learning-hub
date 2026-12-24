@@ -1,0 +1,104 @@
+[
+  {
+    "card_id": "fc-1",
+    "kind": "definition",
+    "front": "What does Section 15 of ITO-2001 cover?",
+    "back": "Income from property (charging provision for rent and related income from buildings and land).",
+    "mnemonic_or_tip": "Think '15 = Property Income charge'.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-2",
+    "kind": "section_recall",
+    "front": "Which section addresses non-adjustable amounts received in relation to buildings?",
+    "back": "Section 16 of the Income Tax Ordinance, 2001.",
+    "mnemonic_or_tip": "Sec 16 handles building advances/security deposits.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-3",
+    "kind": "concept",
+    "front": "What is code 2001 in ITR-2002 property computation?",
+    "back": "Rent Received or Receivable.",
+    "mnemonic_or_tip": "2001 = Rent 2001.",
+    "sources": [
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-4",
+    "kind": "mnemonic",
+    "front": "What code represents '1/5th of Rent of Building for Repairs' in ITR-2002?",
+    "back": "Code 2031.",
+    "mnemonic_or_tip": "Repair deduction code is 2031.",
+    "sources": [
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-5",
+    "kind": "definition",
+    "front": "What is the status of Section 17 of ITO-2001?",
+    "back": "Omitted by the Finance Act, 2006.",
+    "mnemonic_or_tip": "Sec 17 was omitted in 2006.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-6",
+    "kind": "concept",
+    "front": "Under which Part of Chapter III in ITO-2001 is Income from Property located?",
+    "back": "Part III (Head of Income: Income from Property).",
+    "mnemonic_or_tip": "Chapter III, Part III.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

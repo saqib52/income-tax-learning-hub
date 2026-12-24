@@ -1,0 +1,117 @@
+[
+  {
+    "question_id": "q-1",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "What is the primary effect of a Deductible Allowance under Part IX of ITO-2001?",
+    "options": [
+      "A) Reduces taxable income directly",
+      "B) Reduces final tax liability directly",
+      "C) Refunds tax paid in previous years",
+      "D) Increases total income"
+    ],
+    "correct_answer": "A) Reduces taxable income directly",
+    "explanation": "Deductible allowances are subtracted from total income to arrive at taxable income.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:IX:17:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. IX",
+        "page_start": 4,
+        "page_end": 4,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-2",
+    "question_type": "mcq",
+    "difficulty": "intermediate",
+    "prompt": "Under Section 60(3), what happens to any unabsorbed Zakat allowance for a tax year?",
+    "options": [
+      "A) Carried forward to the next tax year",
+      "B) Carried back to the preceding tax year",
+      "C) Refunded by the Commissioner",
+      "D) Cannot be refunded, carried forward, or carried back"
+    ],
+    "correct_answer": "D) Cannot be refunded, carried forward, or carried back",
+    "explanation": "Section 60(3) explicitly prohibits refunding, carrying forward, or carrying back any unabsorbed Zakat allowance.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-3",
+    "question_type": "scenario",
+    "difficulty": "intermediate",
+    "prompt": "Mr. Babar has a taxable income of 1,600,000 PKR and paid tuition fees for his children. Can he claim a deductible allowance under Section 60D?",
+    "options": [
+      "A) Yes, because he paid tuition fees",
+      "B) No, because his taxable income is 1.5 million rupees or more",
+      "C) Yes, up to 50% of his income",
+      "D) Yes, with Commissioner's approval"
+    ],
+    "correct_answer": "B) No, because his taxable income is 1.5 million rupees or more",
+    "explanation": "Section 60D(1) requires the taxable income to be less than one and a half million rupees.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c2",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-4",
+    "question_type": "short_answer",
+    "difficulty": "advanced",
+    "prompt": "State the formula used to calculate a person's tax credit for charitable donations under Section 61.",
+    "options": [],
+    "correct_answer": "(A / B) x C",
+    "explanation": "Where A is tax assessed before credits, B is taxable income, and C is the lesser of donations or statutory limit.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:61:161:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. X > Sec. 61",
+        "page_start": 139,
+        "page_end": 150,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-5",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "Which part of Chapter III of ITO-2001 deals with Tax Credits?",
+    "options": [
+      "A) Part VIII",
+      "B) Part IX",
+      "C) Part X",
+      "D) Part XI"
+    ],
+    "correct_answer": "C) Part X",
+    "explanation": "Part X of Chapter III of ITO-2001 covers Tax Credits.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:X:18:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. X",
+        "page_start": 4,
+        "page_end": 5,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

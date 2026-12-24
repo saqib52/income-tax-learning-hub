@@ -1,0 +1,636 @@
+{
+  "slug": "section-155",
+  "topic": "Section 155",
+  "generated_at": "2026-12-21T18:10:09.295884Z",
+  "generation_mode": "gemini",
+  "notes": {
+    "topic_title": "Section 155",
+    "detailed_notes": "Detailed statutory notes covering Section 155 of the Income Tax Ordinance, 2001, relating to the deduction of tax at source on rent of immovable property, as well as related provisions concerning individuals, companies, and associations of persons under the First Schedule.",
+    "simple_english_overview": "Section 155 of the Income Tax Ordinance, 2001 deals with withholding tax (deduction of tax at source) on the rent of immovable property. Different tax rates and slabs apply depending on whether the recipient of the rent is an individual, an association of persons (AOP), or a company.",
+    "urdu_overview": "سیکشن 155 انکم ٹیکس آرڈیننس 2001 کے تحت غیر منقولہ جائیداد (immovable property) کے کرائے پر سورس پر ٹیکس کی کٹوتی (withholding tax) سے متعلق ہے۔ افراد، ایسوسی ایشن آف پرسنز (AOP) اور کمپنیوں کے لیے کرائے کی رقم پر ٹیکس کی شرحیں مختلف ہوتی ہیں۔",
+    "legal_terminology": [
+      {
+        "term": "Rent of Immovable Property",
+        "definition_english": "Amount received or receivable as rent for the use of or occupation of immovable property, subject to tax deduction at source under Section 155.",
+        "definition_urdu": "غیر منقولہ جائیداد کے استعمال یا قبضے کے لیے کرائے کی مد میں موصول ہونے والی رقم جس پر سیکشن 155 کے تحت ٹیکس کاٹا جاتا ہے۔",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:div:III:51:c0",
+            "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+            "page_start": 9,
+            "page_end": 9,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      },
+      {
+        "term": "Deduction of Tax at Source",
+        "definition_english": "The mechanism where a payer deducts income tax before making payments to the recipient, such as rental payments under Section 155.",
+        "definition_urdu": "",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:div:III:51:c0",
+            "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+            "page_start": 9,
+            "page_end": 9,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      },
+      {
+        "term": "Association of Persons (AOP)",
+        "definition_english": "Includes a partnership, a Hindu undivided family, any society, or any other body of persons formed for a common purpose, subject to specific tax deduction rates on property rent.",
+        "definition_urdu": "اس میں شراکت داری (partnership)، ہندو خاندان، کوئی سوسائٹی یا افراد کا ایسا گروپ شامل ہے جو مشترکہ مقصد کے لیے بنایا گیا ہو، جس پر پراپرٹی کے کرائے پر مخصوص شرح سے ٹیکس کٹوتی ہوتی ہے۔",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:div:IV:379:c1",
+            "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+            "page_start": 566,
+            "page_end": 569,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      }
+    ],
+    "section_analyses": [
+      {
+        "section_number": "155",
+        "title": "Rent of Immovable Property",
+        "summary": "Governs the deduction of tax at source on rent of immovable property, specifying rates for individuals, associations of persons (AOPs), and companies based on gross rent slabs.",
+        "simple_english": "Under Section 155, tax must be deducted from rent payments for immovable property. The rate varies depending on whether the landlord is an individual/AOP or a company, and increases with higher rent slabs.",
+        "urdu_explanation": "سیکشن 155 کے تحت، غیر منقولہ جائیداد کے کرائے پر ٹیکس کاٹا جاتا ہے۔ ٹیکس کی شرح اس بات پر منحصر ہے کہ مالک مکان کوئی فرد/AOP ہے یا کمپنی، اور کرائے کی رقم بڑھنے کے ساتھ شرح میں اضافہ ہوتا ہے۔",
+        "key_conditions": [
+          "Tax must be deducted on gross rent of immovable property.",
+          "Different tax rate schedules apply to individuals/AOPs versus companies.",
+          "Exemptions or nil-rate thresholds apply to lower rental brackets for individuals and AOPs."
+        ],
+        "exceptions": [
+          "Where gross amount of rent does not exceed Rs. 150,000 for individuals and AOPs (Nil rate)."
+        ],
+        "example": "An individual receives a gross annual rent of Rs. 300,000. Under the First Schedule, tax is calculated at 5 percent of the gross amount exceeding Rs. 150,000.",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:div:III:51:c0",
+            "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+            "page_start": 9,
+            "page_end": 9,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          },
+          {
+            "chunk_id": "ito-2001:div:IV:379:c1",
+            "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+            "page_start": 566,
+            "page_end": 569,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      },
+      {
+        "section_number": "First Schedule, Part III, Division V",
+        "title": "Rate of Tax to be Deducted under Section 155 (Income from Property)",
+        "summary": "Provides the detailed statutory tax rate slabs for individuals, associations of persons, and companies on property rent under Section 155.",
+        "simple_english": "This division lists the exact tax brackets and percentages applied to gross rent under Section 155.",
+        "urdu_explanation": "یہ ڈویژن سیکشن 155 کے تحت پراپرٹی کے کرائے پر لگنے والے ٹیکس کی تفصیلی سلیب اور فیصد بتاتی ہے۔",
+        "key_conditions": [
+          "Individual and AOP rent up to Rs. 150,000 is taxed at Nil.",
+          "Company rent thresholds start with 5 percent for rent not exceeding Rs. 400,000."
+        ],
+        "exceptions": [
+          "Specific bracket limits as defined in the statutory tables."
+        ],
+        "example": "A company receiving rent up to Rs. 400,000 is subject to a 5 percent tax rate on the gross amount.",
+        "sources": [
+          {
+            "chunk_id": "ito-2001:div:IV:379:c1",
+            "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+            "page_start": 566,
+            "page_end": 569,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      }
+    ],
+    "comparison_tables": [
+      {
+        "title": "Tax Rates on Rent of Immovable Property under Section 155",
+        "headers": [
+          "Taxpayer Category",
+          "Gross Rent Bracket",
+          "Tax Rate / Formula"
+        ],
+        "rows": [
+          [
+            "Individual & AOP",
+            "Does not exceed Rs. 150,000",
+            "Nil"
+          ],
+          [
+            "Individual & AOP",
+            "Exceeds Rs. 150,000 but not Rs. 400,000",
+            "5% of the gross amount exceeding Rs. 150,000"
+          ],
+          [
+            "Company",
+            "Does not exceed Rs. 400,000",
+            "5% of the gross amount of rent"
+          ]
+        ],
+        "sources": [
+          {
+            "chunk_id": "ito-2001:div:IV:379:c1",
+            "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+            "page_start": 566,
+            "page_end": 569,
+            "authority_label": "STATUTORY LAW",
+            "tax_year": null
+          }
+        ]
+      }
+    ],
+    "revision_summary": [
+      "Section 155 governs withholding tax on rent of immovable property.",
+      "Tax rates depend on the recipient category: Individual/AOP vs Company.",
+      "For individuals and AOPs, gross rent up to Rs. 150,000 attracts Nil tax.",
+      "Progressive slabs apply for higher rent amounts as detailed in the First Schedule."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  "case_studies": [
+    {
+      "case_id": "case-1",
+      "title": "Individual Property Rent Withholding",
+      "difficulty": "beginner",
+      "scenario": "An individual rents out a commercial shop and receives a gross annual rent of Rs. 300,000. The tenant wants to know the applicable withholding tax requirement under Section 155.",
+      "questions": [
+        "What is the applicable tax rate bracket for an individual receiving Rs. 300,000 gross rent?",
+        "How is the tax calculated?"
+      ],
+      "relevant_provisions": [
+        "Section 155",
+        "First Schedule, Part III, Division V"
+      ],
+      "hints": [
+        "Check the individual and association of persons tax table for rent exceeding Rs. 150,000 but not exceeding Rs. 400,000."
+      ],
+      "detailed_solution": "Since the gross rent of Rs. 300,000 exceeds Rs. 150,000 but does not exceed Rs. 400,000, the tax rate is 5 percent of the gross amount exceeding Rs. 150,000. Calculation: (300,000 - 150,000) * 5% = Rs. 7,500.",
+      "incorrect_approaches": [
+        "Applying the company tax rate to an individual landlord.",
+        "Applying tax on the entire Rs. 300,000 without subtracting the Rs. 150,000 threshold."
+      ],
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "case_id": "case-2",
+      "title": "Company Property Rent Slabs",
+      "difficulty": "intermediate",
+      "scenario": "A registered corporate entity owns a building and leases it out, receiving a gross annual rent of Rs. 800,000. The tenant is responsible for deducting tax under Section 155.",
+      "questions": [
+        "Which tax schedule applies to a company receiving rent?",
+        "What is the tax deduction amount?"
+      ],
+      "relevant_provisions": [
+        "Section 155",
+        "First Schedule, Part III, Division V (Company Rates)"
+      ],
+      "hints": [
+        "Look at the company rent table where rent exceeds Rs. 400,000 but does not exceed Rs. 1,000,000."
+      ],
+      "detailed_solution": "For a company where gross rent exceeds Rs. 400,000 but does not exceed Rs. 1,000,000, the rate is Rs. 20,000 plus 7.5 percent of the gross amount exceeding Rs. 400,000. Calculation: Rs. 20,000 + (800,000 - 400,000) * 7.5% = 20,000 + 30,000 = Rs. 50,000.",
+      "incorrect_approaches": [
+        "Using individual tax exemptions for a company.",
+        "Applying a flat 5% on the entire Rs. 800,000."
+      ],
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "case_id": "case-3",
+      "title": "Low Rent Threshold Evaluation",
+      "difficulty": "advanced",
+      "scenario": "An association of persons (AOP) rents out a small storage facility for an annual gross rent of Rs. 120,000. The tenant deducts 5% tax from the payment.",
+      "questions": [
+        "Was the tenant correct in deducting tax under Section 155?",
+        "What is the correct statutory tax treatment?"
+      ],
+      "relevant_provisions": [
+        "Section 155",
+        "First Schedule, Part III, Division V"
+      ],
+      "hints": [
+        "Check the threshold for individuals and AOPs where gross rent does not exceed Rs. 150,000."
+      ],
+      "detailed_solution": "The tenant was incorrect. For individuals and AOPs, where the gross amount of rent does not exceed Rs. 150,000, the rate of tax to be deducted is Nil. No tax deduction should have been made.",
+      "incorrect_approaches": [
+        "Assuming all rent payments are subject to mandatory tax deduction regardless of amount.",
+        "Applying company rates to an AOP."
+      ],
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "flashcards": [
+    {
+      "card_id": "fc-1",
+      "kind": "definition",
+      "front": "What does Section 155 of the Income Tax Ordinance, 2001 deal with?",
+      "back": "Deduction of tax at source on rent of immovable property.",
+      "mnemonic_or_tip": "Think 155 = Property Rent Withholding.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-2",
+      "kind": "concept",
+      "front": "What is the tax rate for individuals/AOPs when gross rent does not exceed Rs. 150,000?",
+      "back": "Nil (0%).",
+      "mnemonic_or_tip": "Below 150k for individuals/AOPs = Nil tax.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-3",
+      "kind": "section_recall",
+      "front": "Which Schedule and Division contain the tax rates for Section 155?",
+      "back": "First Schedule, Part III, Division V.",
+      "mnemonic_or_tip": null,
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-4",
+      "kind": "mnemonic",
+      "front": "How to remember the base threshold for individual property rent?",
+      "back": "150 is the magic number (Rs. 150,000 threshold for Nil tax on individuals/AOPs).",
+      "mnemonic_or_tip": null,
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-5",
+      "kind": "concept",
+      "front": "What is the tax rate for a company when gross rent does not exceed Rs. 400,000?",
+      "back": "5 per cent of the gross amount of rent.",
+      "mnemonic_or_tip": null,
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "card_id": "fc-6",
+      "kind": "definition",
+      "front": "What does 'Division III' of Part V of Chapter X in ITO-2001 cover?",
+      "back": "Deduction of Tax at Source (Withholding Tax provisions).",
+      "mnemonic_or_tip": null,
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "diagrams": [
+    {
+      "diagram_id": "diag-1",
+      "title": "Section 155 Property Rent Tax Applicability Decision Tree",
+      "diagram_type": "flowchart",
+      "mermaid_code": "flowchart TD\n  A[\"Start: Rent Payment (Sec. 155)\"] --> B{\"Who is the recipient?\"}\n  B -->|Individual or AOP| C{\"Gross Rent <= Rs. 150,000?\"}\n  B -->|Company| D{\"Gross Rent <= Rs. 400,000?\"}\n  C -->|Yes| E[\"Tax Rate: Nil\"]\n  C -->|No| F[\"Apply Individual/AOP Slab Rates\"]\n  D -->|Yes| G[\"Tax Rate: 5% of gross rent\"]\n  D -->|No| H[\"Apply Higher Company Slabs\"]",
+      "caption": "Decision tree for determining tax withholding applicability under Section 155 based on recipient type and rent amount.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "diagram_id": "diag-2",
+      "title": "Individual & AOP Rent Slab Decision Tree",
+      "diagram_type": "flowchart",
+      "mermaid_code": "flowchart TD\n  A[\"Individual/AOP Gross Rent\"] --> B{\"Does not exceed Rs. 150,000?\"}\n  B -->|Yes| C[\"Nil Tax\"]\n  B -->|No| D{\"Exceeds Rs. 150k but <= Rs. 400k?\"}\n  D -->|Yes| E[\"5% of amount exceeding Rs. 150,000\"]\n  D -->|No| F[\"Check higher slabs (up to 1M and above)\"]",
+      "caption": "Decision tree for individual and AOP rent slabs under First Schedule Part III Division V.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "diagram_id": "diag-3",
+      "title": "Company Rent Slab Decision Tree",
+      "diagram_type": "flowchart",
+      "mermaid_code": "flowchart TD\n  A[\"Company Gross Rent\"] --> B{\"Does not exceed Rs. 400,000?\"}\n  B -->|Yes| C[\"5% of gross amount of rent\"]\n  B -->|No| D{\"Exceeds Rs. 400k but <= Rs. 1,000,000?\"}\n  D -->|Yes| E[\"Rs. 20,000 plus 7.5% of amount exceeding Rs. 400,000\"]\n  D -->|No| F[\"Apply slab for rent exceeding Rs. 1,000,000\"]",
+      "caption": "Decision tree for company rent tax deduction slabs.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "diagram_id": "diag-4",
+      "title": "Concept Map of Section 155 in Withholding Framework",
+      "diagram_type": "flowchart",
+      "mermaid_code": "flowchart TD\n  A[\"ITO-2001 Ch. X Pt. V Div. III\"] --> B[\"Section 155: Rent of Immovable Property\"]\n  B --> C[\"First Schedule Part III Division V Rates\"]\n  C --> D[\"Individual and AOP Slabs\"]\n  C --> E[\"Company Slabs\"]",
+      "caption": "Concept map showing where Section 155 fits within the Ordinance and Schedule structure.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        },
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "diagram_id": "diag-5",
+      "title": "Tax Deductor Compliance Check",
+      "diagram_type": "flowchart",
+      "mermaid_code": "flowchart TD\n  A[\"Making Rent Payment\"] --> B{\"Is property immovable?\"}\n  B -->|Yes| C[\"Deduct tax under Section 155\"]\n  B -->|No| D[\"Not covered under Section 155\"]\n  C --> E[\"Deposit tax to government treasury\"]",
+      "caption": "Compliance workflow for withholding agents paying property rent.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "quiz_questions": [
+    {
+      "question_id": "q-1",
+      "question_type": "mcq",
+      "difficulty": "beginner",
+      "prompt": "What is the subject matter of Section 155 of the Income Tax Ordinance, 2001?",
+      "options": [
+        "A) Salary",
+        "B) Dividends",
+        "C) Rent of immovable property",
+        "D) Exports"
+      ],
+      "correct_answer": "C) Rent of immovable property",
+      "explanation": "Section 155 specifically deals with the deduction of tax at source on rent of immovable property.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-2",
+      "question_type": "mcq",
+      "difficulty": "intermediate",
+      "prompt": "Under the First Schedule, what is the tax rate on property rent for an individual or AOP where the gross amount does not exceed Rs. 150,000?",
+      "options": [
+        "A) Nil",
+        "B) 5 per cent",
+        "C) 7.5 per cent",
+        "D) 10 per cent"
+      ],
+      "correct_answer": "A) Nil",
+      "explanation": "Where the gross amount of rent does not exceed Rs. 150,000 for individuals and AOPs, the tax rate is Nil.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-3",
+      "question_type": "scenario",
+      "difficulty": "intermediate",
+      "prompt": "A company receives gross annual rent of Rs. 350,000 from a commercial building. What is the tax rate applicable under Section 155?",
+      "options": [
+        "A) Nil",
+        "B) 5 per cent of the gross amount of rent",
+        "C) 7.5 per cent",
+        "D) 10 per cent"
+      ],
+      "correct_answer": "B) 5 per cent of the gross amount of rent",
+      "explanation": "For a company, where the gross amount of rent does not exceed Rs. 400,000, the tax rate is 5 percent of the gross amount of rent.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-4",
+      "question_type": "short_answer",
+      "difficulty": "advanced",
+      "prompt": "Name the division and schedule of the Income Tax Ordinance, 2001 where tax rates for Section 155 are prescribed.",
+      "options": [],
+      "correct_answer": "First Schedule, Part III, Division V",
+      "explanation": "Division V of Part III of the First Schedule sets out the tax rates to be deducted under section 155 for individuals, AOPs, and companies.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:IV:379:c1",
+          "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+          "page_start": 566,
+          "page_end": 569,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    },
+    {
+      "question_id": "q-5",
+      "question_type": "mcq",
+      "difficulty": "beginner",
+      "prompt": "In which chapter and part of the Income Tax Ordinance, 2001 is Section 155 located?",
+      "options": [
+        "A) Chapter X, Part V, Division III",
+        "B) Chapter V, Part II, Division I",
+        "C) Chapter XII, Part III",
+        "D) Chapter VIII"
+      ],
+      "correct_answer": "A) Chapter X, Part V, Division III",
+      "explanation": "Section 155 falls under Division III (Deduction of Tax at Source) of Part V of Chapter X of the Income Tax Ordinance, 2001.",
+      "sources": [
+        {
+          "chunk_id": "ito-2001:div:III:51:c0",
+          "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+          "page_start": 9,
+          "page_end": 9,
+          "authority_label": "STATUTORY LAW",
+          "tax_year": null
+        }
+      ]
+    }
+  ],
+  "verification": {
+    "passed": true,
+    "total_references_checked": 33,
+    "valid_references": 33,
+    "invalid_references": [],
+    "mermaid_valid": true,
+    "mermaid_errors": [],
+    "warnings": []
+  }
+}

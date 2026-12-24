@@ -1,0 +1,119 @@
+[
+  {
+    "case_id": "case-1",
+    "title": "Basic Rental Income Computation",
+    "difficulty": "beginner",
+    "scenario": "Mr. Aslam owns a commercial building in Karachi and leases it out for an annual rent of PKR 1,200,000. He incurs local rates and insurance expenses.",
+    "questions": [
+      "Under which statutory section is this rental income charged?",
+      "Which tax form code represents rent received or receivable?"
+    ],
+    "relevant_provisions": [
+      "Section 15",
+      "Section 15A"
+    ],
+    "hints": [
+      "Refer to Part III of Chapter III of ITO-2001."
+    ],
+    "detailed_solution": "Mr. Aslam's rental income is chargeable under Section 15 of ITO-2001. The gross rent received or receivable is reported under code 2001 as per ITR-2002, and allowable deductions like repairs and insurance can be claimed under Section 15A.",
+    "incorrect_approaches": [
+      "Treating rental income under Income from Business without commercial activity justification."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-2",
+    "title": "Non-Adjustable Advance on Building Lease",
+    "difficulty": "intermediate",
+    "scenario": "Mrs. Tariq leases out a commercial warehouse and receives a non-adjustable advance amount from the tenant along with regular monthly rent.",
+    "questions": [
+      "Which section governs non-adjustable amounts received in relation to buildings?",
+      "What is the corresponding tax return code for 1/10th of the amount not adjusted against rent?"
+    ],
+    "relevant_provisions": [
+      "Section 16"
+    ],
+    "hints": [
+      "Check ITR-2002 property computation codes."
+    ],
+    "detailed_solution": "Section 16 of ITO-2001 applies to non-adjustable amounts received in relation to buildings. In the tax return (ITR-2002), 1/10th of the amount not adjusted against rent is reported under code 2002.",
+    "incorrect_approaches": [
+      "Taxing the entire non-adjustable advance in a single tax year without statutory spreading."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-3",
+    "title": "Complex Property Deductions & Code Mapping",
+    "difficulty": "advanced",
+    "scenario": "A corporate entity owns multiple commercial properties across Pakistan, claiming repairs (1/5th of rent of building under code 2031), insurance premiums (code 2032), and local taxes (code 2033) while accounting for forfeited deposits under a contract for sale of property (code 2003).",
+    "questions": [
+      "How are repair deductions and local rates mapped in ITR-2002?",
+      "What is the statutory linkage between Section 15 and Section 15A?"
+    ],
+    "relevant_provisions": [
+      "Section 15",
+      "Section 15A",
+      "Section 16"
+    ],
+    "hints": [
+      "Examine the ITR-2002 property lines from codes 2001 to 2098."
+    ],
+    "detailed_solution": "Section 15 charges income from property, while Section 15A outlines deductions. In ITR-2002, code 2031 captures 1/5th of rent of building for repairs, code 2032 captures insurance premium, and code 2033 captures local rate/tax/charge/cess, ensuring all statutory deductions are correctly reconciled against gross rental receipts.",
+    "incorrect_approaches": [
+      "Claiming arbitrary repair percentages not supported by Section 15A or ITR-2002 computation rules."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

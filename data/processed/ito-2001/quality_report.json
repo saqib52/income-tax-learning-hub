@@ -1,0 +1,35 @@
+{
+  "source_id": "ito-2001",
+  "file_name": "2026724177725705IncomeTaxOrdinanace2001.pdf",
+  "document_type": "ordinance",
+  "tax_year": null,
+  "total_pages": 839,
+  "pages_with_text": 839,
+  "empty_pages": 0,
+  "scanned_candidate_pages": 0,
+  "ocr_pages_succeeded": 0,
+  "ocr_pages_failed": 0,
+  "total_characters": 2055271,
+  "table_count": 0,
+  "unit_counts": {
+    "part": 122,
+    "chapter": 28,
+    "division": 92,
+    "schedule": 29,
+    "section": 227
+  },
+  "orphan_text_chars": 86,
+  "orphan_text_ratio": 0.0,
+  "sample_citations": [
+    "ITO-2001 > Pt. I",
+    "ITO-2001 > Ch. 1",
+    "ITO-2001 > Ch. II",
+    "ITO-2001 > Ch. III",
+    "ITO-2001 > Ch. III > Pt. I",
+    "ITO-2001 > Ch. III > Pt. II",
+    "ITO-2001 > Ch. III > Pt. III",
+    "ITO-2001 > Ch. III > Pt. IV"
+  ],
+  "warnings": [],
+  "elapsed_seconds": 2.49
+}

@@ -1,0 +1,104 @@
+[
+  {
+    "card_id": "fc-1",
+    "kind": "definition",
+    "front": "What does Section 155 of the Income Tax Ordinance, 2001 deal with?",
+    "back": "Deduction of tax at source on rent of immovable property.",
+    "mnemonic_or_tip": "Think 155 = Property Rent Withholding.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-2",
+    "kind": "concept",
+    "front": "What is the tax rate for individuals/AOPs when gross rent does not exceed Rs. 150,000?",
+    "back": "Nil (0%).",
+    "mnemonic_or_tip": "Below 150k for individuals/AOPs = Nil tax.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-3",
+    "kind": "section_recall",
+    "front": "Which Schedule and Division contain the tax rates for Section 155?",
+    "back": "First Schedule, Part III, Division V.",
+    "mnemonic_or_tip": null,
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-4",
+    "kind": "mnemonic",
+    "front": "How to remember the base threshold for individual property rent?",
+    "back": "150 is the magic number (Rs. 150,000 threshold for Nil tax on individuals/AOPs).",
+    "mnemonic_or_tip": null,
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-5",
+    "kind": "concept",
+    "front": "What is the tax rate for a company when gross rent does not exceed Rs. 400,000?",
+    "back": "5 per cent of the gross amount of rent.",
+    "mnemonic_or_tip": null,
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "card_id": "fc-6",
+    "kind": "definition",
+    "front": "What does 'Division III' of Part V of Chapter X in ITO-2001 cover?",
+    "back": "Deduction of Tax at Source (Withholding Tax provisions).",
+    "mnemonic_or_tip": null,
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "case_id": "case-1",
+    "title": "Disposal of Personal Gold Jewellery at a Loss",
+    "difficulty": "beginner",
+    "scenario": "Zainab purchased antique gold jewellery for PKR 1,200,000 in 2021. Due to an urgent cash requirement in tax year 2024, she sold the jewellery to a local dealer for PKR 950,000, incurring a net financial loss of PKR 250,000. In the same tax year, she earned a taxable capital gain of PKR 300,000 on another capital asset. She wishes to deduct her PKR 250,000 loss against her taxable capital gain.",
+    "questions": [
+      "Is Zainab allowed to deduct the PKR 250,000 loss from her taxable capital gain under the Income Tax Ordinance, 2001?",
+      "Which specific provision governs the tax treatment of this transaction?"
+    ],
+    "relevant_provisions": [
+      "ITO-2001 Section 38(5)(b)"
+    ],
+    "hints": [
+      "Check whether jewellery is listed under Section 38(5)."
+    ],
+    "detailed_solution": "1. Under Section 38(5)(b) of the Income Tax Ordinance, 2001, no loss shall be recognized under the Ordinance on the disposal of jewellery.\n2. Although Zainab suffered a mathematical loss of PKR 250,000 calculated as cost (A = 1,200,000) minus consideration (B = 950,000), Section 38(5) explicitly prohibits recognition of losses arising from the disposal of jewellery.\n3. Therefore, Zainab cannot deduct this PKR 250,000 loss against her PKR 300,000 taxable capital gain. Her taxable capital gain remains PKR 300,000.",
+    "incorrect_approaches": [
+      "Assuming that all capital losses can be automatically set off against capital gains under Section 38(1) without checking Section 38(5) restrictions."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-2",
+    "title": "Multi-Asset Capital Disposal Portfolio Analysis",
+    "difficulty": "intermediate",
+    "scenario": "Tariq disposed of three capital assets during the tax year:\n1. Asset 1: A rare manuscript purchased for PKR 400,000 and sold for PKR 250,000 (Loss: PKR 150,000).\n2. Asset 2: A vintage coin medallion purchased for PKR 100,000 and sold for PKR 60,000 (Loss: PKR 40,000).\n3. Asset 3: A taxable capital asset (unlisted investment) purchased for PKR 800,000 and sold for PKR 500,000 (Loss: PKR 300,000).\n\nTariq wants to know which of these three losses are recognized under Section 38 of the Ordinance.",
+    "questions": [
+      "Which of the three losses can be recognized for tax deduction purposes?",
+      "What is the total statutory loss recognized under Section 38?"
+    ],
+    "relevant_provisions": [
+      "ITO-2001 Section 38(1)",
+      "ITO-2001 Section 38(3)",
+      "ITO-2001 Section 38(5)(c)",
+      "ITO-2001 Section 38(5)(e)"
+    ],
+    "hints": [
+      "Evaluate each asset against Section 38(5)(c) for manuscripts and Section 38(5)(e) for coins/medallions."
+    ],
+    "detailed_solution": "1. Asset 1 (Rare manuscript): Disallowed. Under Section 38(5)(c), no loss is recognized on the disposal of a rare manuscript, folio, or book. Recognized Loss = PKR 0.\n2. Asset 2 (Coin medallion): Disallowed. Under Section 38(5)(e), no loss is recognized on the disposal of a coin or medallion. Recognized Loss = PKR 0.\n3. Asset 3 (Unlisted taxable investment): Allowed. This is a standard capital asset not covered by Section 38(5) or Section 38(2). Loss computed as A - B = PKR 800,000 - PKR 500,000 = PKR 300,000. Recognized Loss = PKR 300,000.\n4. Total statutory loss recognized under Section 38 = PKR 300,000.",
+    "incorrect_approaches": [
+      "Totaling all three losses (150,000 + 40,000 + 300,000 = 490,000) and claiming the full amount."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-3",
+    "title": "Comprehensive Asset Classification and Loss Eligibility Evaluation",
+    "difficulty": "advanced",
+    "scenario": "An art collector and investor, Hamza, sold four assets in the current tax year:\n- Asset A: An oil painting sold at a loss of PKR 500,000.\n- Asset B: An antique table sold at a loss of PKR 200,000.\n- Asset C: A capital asset whose gain is legally exempt from tax, sold at a loss of PKR 150,000.\n- Asset D: A commercial capital asset (taxable gain if realized), sold at a loss of PKR 400,000.\n\nHamza's tax consultant claimed a total capital loss deduction of PKR 1,250,000 (500,000 + 200,000 + 150,000 + 400,000). Analyze the tax advisor's treatment under Section 38.",
+    "questions": [
+      "Evaluate the legality of claiming losses for Assets A, B, C, and D under Sections 38(1), 38(2), and 38(5).",
+      "What is the correct deductible capital loss under Section 38?"
+    ],
+    "relevant_provisions": [
+      "ITO-2001 Section 38(1)",
+      "ITO-2001 Section 38(2)",
+      "ITO-2001 Section 38(5)(a)",
+      "ITO-2001 Section 38(5)(f)"
+    ],
+    "hints": [
+      "Check 38(5)(a) for painting, 38(5)(f) for antique, 38(2) for exempt asset, and 38(1) for commercial asset."
+    ],
+    "detailed_solution": "1. Asset A (Painting): Disallowed under Section 38(5)(a) (painting/drawing/work of art). Recognized loss = PKR 0.\n2. Asset B (Antique): Disallowed under Section 38(5)(f) (antique). Recognized loss = PKR 0.\n3. Asset C (Exempt gain asset): Disallowed under Section 38(2), which explicitly states that no loss shall be deducted where a gain on disposal would not be chargeable to tax. Recognized loss = PKR 0.\n4. Asset D (Commercial asset with taxable gain capability): Allowed under Section 38(1) & 38(3). Recognized loss = PKR 400,000.\n5. Conclusion: The tax consultant's claim of PKR 1,250,000 is incorrect. The only allowable capital loss under Section 38 is PKR 400,000.",
+    "incorrect_approaches": [
+      "Ignoring Section 38(2) and assuming losses on tax-exempt assets can offset taxable capital gains.",
+      "Failing to apply Section 38(5)(a) and 38(5)(f) restrictions to personal collectible assets."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

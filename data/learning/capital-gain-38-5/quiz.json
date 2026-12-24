@@ -1,0 +1,122 @@
+[
+  {
+    "question_id": "q-1",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "Under Section 38(5) of the Income Tax Ordinance, 2001, which of the following capital assets is explicitly BARRED from loss recognition?",
+    "options": [
+      "A) Jewellery",
+      "B) Shares of an unlisted company",
+      "C) Commercial immoveable property",
+      "D) Industrial plant and machinery"
+    ],
+    "correct_answer": "A) Jewellery",
+    "explanation": "Section 38(5)(b) explicitly states that no loss shall be recognized under the Ordinance on the disposal of jewellery.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-2",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "What formula is set out in Section 38(3) to compute the loss arising on disposal of a capital asset?",
+    "options": [
+      "A) B - A",
+      "B) A - B",
+      "C) (A + B) / 2",
+      "D) A * B"
+    ],
+    "correct_answer": "B) A - B",
+    "explanation": "Section 38(3) prescribes the formula A - B, where A is the cost of the asset and B is the consideration received.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-3",
+    "question_type": "mcq",
+    "difficulty": "intermediate",
+    "prompt": "According to Section 38(2), under what condition is a capital loss CANNOT be deducted?",
+    "options": [
+      "A) When the asset is sold after 1 year",
+      "B) When a gain on disposal of such asset would not be chargeable to tax",
+      "C) When the seller is an individual",
+      "D) When consideration exceeds PKR 1,000,000"
+    ],
+    "correct_answer": "B) When a gain on disposal of such asset would not be chargeable to tax",
+    "explanation": "Section 38(2) states that no loss shall be deducted on the disposal of a capital asset where a gain on the disposal of such asset would not be chargeable to tax.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-4",
+    "question_type": "scenario",
+    "difficulty": "intermediate",
+    "prompt": "An art enthusiast sold a rare painting at a loss of PKR 400,000 and an antique vase at a loss of PKR 100,000. Can he claim a total capital loss of PKR 500,000 against his income?",
+    "options": [
+      "A) Yes, full PKR 500,000 loss is deductible under Section 38(1).",
+      "B) No, because both paintings (Sec. 38(5)(a)) and antiques (Sec. 38(5)(f)) are barred from loss recognition.",
+      "C) Only the loss on the antique vase is deductible.",
+      "D) Only 50% of the combined loss is recognized."
+    ],
+    "correct_answer": "B) No, because both paintings (Sec. 38(5)(a)) and antiques (Sec. 38(5)(f)) are barred from loss recognition.",
+    "explanation": "Both paintings (sub-clause a) and antiques (sub-clause f) are specifically listed under Section 38(5), meaning no loss can be recognized for either asset under the Ordinance.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-5",
+    "question_type": "short_answer",
+    "difficulty": "advanced",
+    "prompt": "List all six categories of capital assets specified under Section 38(5) for which no loss is recognized.",
+    "options": [
+      "A) (a) Painting/sculpture/art; (b) Jewellery; (c) Rare manuscript/book; (d) Postage stamp/first day cover; (e) Coin/medallion; (f) Antique.",
+      "B) (a) Shares; (b) Land; (c) Buildings; (d) Vehicles; (e) Jewellery; (f) Cash.",
+      "C) (a) Stocks; (b) Bonds; (c) Mutual Funds; (d) Commodities; (e) Futures; (f) Options.",
+      "D) (a) Personal furniture; (b) Personal car; (c) Personal clothing; (d) House; (e) Land; (f) Plant."
+    ],
+    "correct_answer": "A) (a) Painting/sculpture/art; (b) Jewellery; (c) Rare manuscript/book; (d) Postage stamp/first day cover; (e) Coin/medallion; (f) Antique.",
+    "explanation": "Section 38(5) lists exactly these six categories: (a) painting, sculpture, drawing or other work of art; (b) jewellery; (c) rare manuscript, folio or book; (d) postage stamp or first day cover; (e) coin or medallion; or (f) antique.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:V:151:c9",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. V",
+        "page_start": 108,
+        "page_end": 115,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

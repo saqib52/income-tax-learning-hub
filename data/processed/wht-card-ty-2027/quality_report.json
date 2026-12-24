@@ -1,0 +1,32 @@
+{
+  "source_id": "wht-card-ty-2027",
+  "file_name": "Withholding_Tax_Collection_Deduction_TY-2027.pdf.coredownload.inline.pdf.pdf",
+  "document_type": "kpmg_card",
+  "tax_year": "TY-2027",
+  "total_pages": 28,
+  "pages_with_text": 28,
+  "empty_pages": 0,
+  "scanned_candidate_pages": 0,
+  "ocr_pages_succeeded": 0,
+  "ocr_pages_failed": 0,
+  "total_characters": 64896,
+  "table_count": 34,
+  "unit_counts": {
+    "page_block": 28,
+    "kpmg_section": 11
+  },
+  "orphan_text_chars": 0,
+  "orphan_text_ratio": 0.0,
+  "sample_citations": [
+    "WHT-CARD-TY-2027 > p. 1",
+    "WHT-CARD-TY-2027 > p.1 (p. 1)",
+    "WHT-CARD-TY-2027 > p. 2",
+    "WHT-CARD-TY-2027 > p. 3",
+    "WHT-CARD-TY-2027 > p.3 (p. 3)",
+    "WHT-CARD-TY-2027 > p. 4",
+    "WHT-CARD-TY-2027 > p. 5",
+    "WHT-CARD-TY-2027 > p. 6"
+  ],
+  "warnings": [],
+  "elapsed_seconds": 6.18
+}

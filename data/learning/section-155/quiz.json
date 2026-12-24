@@ -1,0 +1,117 @@
+[
+  {
+    "question_id": "q-1",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "What is the subject matter of Section 155 of the Income Tax Ordinance, 2001?",
+    "options": [
+      "A) Salary",
+      "B) Dividends",
+      "C) Rent of immovable property",
+      "D) Exports"
+    ],
+    "correct_answer": "C) Rent of immovable property",
+    "explanation": "Section 155 specifically deals with the deduction of tax at source on rent of immovable property.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-2",
+    "question_type": "mcq",
+    "difficulty": "intermediate",
+    "prompt": "Under the First Schedule, what is the tax rate on property rent for an individual or AOP where the gross amount does not exceed Rs. 150,000?",
+    "options": [
+      "A) Nil",
+      "B) 5 per cent",
+      "C) 7.5 per cent",
+      "D) 10 per cent"
+    ],
+    "correct_answer": "A) Nil",
+    "explanation": "Where the gross amount of rent does not exceed Rs. 150,000 for individuals and AOPs, the tax rate is Nil.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-3",
+    "question_type": "scenario",
+    "difficulty": "intermediate",
+    "prompt": "A company receives gross annual rent of Rs. 350,000 from a commercial building. What is the tax rate applicable under Section 155?",
+    "options": [
+      "A) Nil",
+      "B) 5 per cent of the gross amount of rent",
+      "C) 7.5 per cent",
+      "D) 10 per cent"
+    ],
+    "correct_answer": "B) 5 per cent of the gross amount of rent",
+    "explanation": "For a company, where the gross amount of rent does not exceed Rs. 400,000, the tax rate is 5 percent of the gross amount of rent.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-4",
+    "question_type": "short_answer",
+    "difficulty": "advanced",
+    "prompt": "Name the division and schedule of the Income Tax Ordinance, 2001 where tax rates for Section 155 are prescribed.",
+    "options": [],
+    "correct_answer": "First Schedule, Part III, Division V",
+    "explanation": "Division V of Part III of the First Schedule sets out the tax rates to be deducted under section 155 for individuals, AOPs, and companies.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:IV:379:c1",
+        "citation_path": "ITO-2001 > Sch. FIRST > Pt. III > Div. IV",
+        "page_start": 566,
+        "page_end": 569,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-5",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "In which chapter and part of the Income Tax Ordinance, 2001 is Section 155 located?",
+    "options": [
+      "A) Chapter X, Part V, Division III",
+      "B) Chapter V, Part II, Division I",
+      "C) Chapter XII, Part III",
+      "D) Chapter VIII"
+    ],
+    "correct_answer": "A) Chapter X, Part V, Division III",
+    "explanation": "Section 155 falls under Division III (Deduction of Tax at Source) of Part V of Chapter X of the Income Tax Ordinance, 2001.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:div:III:51:c0",
+        "citation_path": "ITO-2001 > Ch. X > Pt. V > Div. III",
+        "page_start": 9,
+        "page_end": 9,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

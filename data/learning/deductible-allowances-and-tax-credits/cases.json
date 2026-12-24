@@ -1,0 +1,95 @@
+[
+  {
+    "case_id": "case-1",
+    "title": "Zakat Deduction Claim by an Individual",
+    "difficulty": "beginner",
+    "scenario": "Mr. Ahmed earned a salary income of 2,500,000 PKR during the tax year. He paid 100,000 PKR as Zakat through an authorized deduction under the Zakat and Ushr Ordinance, 1980. He wants to know how this affects his taxable income.",
+    "questions": [
+      "Under which section is Mr. Ahmed entitled to claim this deduction?",
+      "Can any unabsorbed Zakat allowance be carried forward to the next year?"
+    ],
+    "relevant_provisions": [
+      "Section 60"
+    ],
+    "hints": [
+      "Check Section 60 regarding Zakat allowance rules."
+    ],
+    "detailed_solution": "Mr. Ahmed is entitled to a deductible allowance under Section 60 for the 100,000 PKR Zakat paid under the 1980 Ordinance. This is subtracted from his total income. Per Section 60(3), any unabsorbed allowance cannot be carried forward, carried back, or refunded.",
+    "incorrect_approaches": [
+      "Treating Zakat as a tax credit instead of a deductible allowance.",
+      "Attempting to carry forward unused Zakat allowance to future tax years."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-2",
+    "title": "Education Expense Allowance Eligibility",
+    "difficulty": "intermediate",
+    "scenario": "Mrs. Fatima has a taxable income of 1,400,000 PKR. She paid tuition fees for her two children amounting to 200,000 PKR and provided the required NTN of the educational institution. She claims a deductible allowance under Section 60D.",
+    "questions": [
+      "Is Mrs. Fatima eligible for the education expense allowance under Section 60D?",
+      "What are the caps for computing her allowable deduction?"
+    ],
+    "relevant_provisions": [
+      "Section 60D"
+    ],
+    "hints": [
+      "Check the income threshold condition in Section 60D(1)."
+    ],
+    "detailed_solution": "Yes, Mrs. Fatima is eligible because her taxable income (1,400,000 PKR) is less than 1.5 million rupees. The allowance is the lesser of: (a) 5% of total tuition fee paid; (b) 25% of taxable income; or (c) 60,000 multiplied by the number of children (2 * 60,000 = 120,000).",
+    "incorrect_approaches": [
+      "Claiming the allowance when taxable income exceeds 1.5 million rupees.",
+      "Failing to provide NTN or the educational institution's name."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:60:159:c2",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. IX > Sec. 60",
+        "page_start": 137,
+        "page_end": 139,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-3",
+    "title": "Charitable Donation Tax Credit Computation",
+    "difficulty": "advanced",
+    "scenario": "A corporate taxpayer has a taxable income (B) of 10,000,000 PKR, an assessed tax before credits (A) of 2,500,000 PKR, and made an eligible donation (C) of 1,000,000 PKR to a recognized university established under federal law.",
+    "questions": [
+      "How is the tax credit computed under Section 61?",
+      "What formula applies to this calculation?"
+    ],
+    "relevant_provisions": [
+      "Section 61"
+    ],
+    "hints": [
+      "Use the formula (A / B) x C."
+    ],
+    "detailed_solution": "The tax credit is computed using the formula (A / B) x C. Here, A = 2,500,000, B = 10,000,000, and C is the lesser of the donation amount or statutory limits. Thus, (2,500,000 / 10,000,000) * 1,000,000 = 250,000 PKR tax credit.",
+    "incorrect_approaches": [
+      "Deducting the donation directly from taxable income instead of calculating a tax credit.",
+      "Applying the formula incorrectly by swapping A and B."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:sec:61:161:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. X > Sec. 61",
+        "page_start": 139,
+        "page_end": 150,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

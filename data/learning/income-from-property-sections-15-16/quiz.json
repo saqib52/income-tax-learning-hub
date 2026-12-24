@@ -1,0 +1,122 @@
+[
+  {
+    "question_id": "q-1",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "Which section of the Income Tax Ordinance, 2001 deals with 'Income from property'?",
+    "options": [
+      "A) Section 12",
+      "B) Section 15",
+      "C) Section 18",
+      "D) Section 20"
+    ],
+    "correct_answer": "B) Section 15",
+    "explanation": "Section 15 of ITO-2001 governs Income from property under Part III of Chapter III.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-2",
+    "question_type": "mcq",
+    "difficulty": "intermediate",
+    "prompt": "What is the status of Section 17 under ITO-2001 as per the provided text?",
+    "options": [
+      "A) Amended by Finance Act, 2020",
+      "B) Omitted by the Finance Act, 2006",
+      "C) Newly inserted by Finance Act, 2024",
+      "D) Unchanged since 2001"
+    ],
+    "correct_answer": "B) Omitted by the Finance Act, 2006",
+    "explanation": "Section 17 was explicitly omitted by the Finance Act, 2006.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-3",
+    "question_type": "scenario",
+    "difficulty": "intermediate",
+    "prompt": "A taxpayer receives a non-adjustable advance amount in relation to a building. Which statutory section governs this amount?",
+    "options": [
+      "A) Section 11",
+      "B) Section 15",
+      "C) Section 16",
+      "D) Section 15A"
+    ],
+    "correct_answer": "C) Section 16",
+    "explanation": "Section 16 specifically covers non-adjustable amounts received in relation to buildings.",
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:III:7:c0",
+        "citation_path": "ITO-2001 > Ch. III > Pt. III",
+        "page_start": 2,
+        "page_end": 2,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-4",
+    "question_type": "short_answer",
+    "difficulty": "advanced",
+    "prompt": "Identify the ITR-2002 form code for '1/5th of Rent of Building for Repairs'.",
+    "options": [
+      "A) Code 2001",
+      "B) Code 2002",
+      "C) Code 2031",
+      "D) Code 2032"
+    ],
+    "correct_answer": "C) Code 2031",
+    "explanation": "Code 2031 represents 1/5th of Rent of Building for Repairs in the ITR-2002 property schedule.",
+    "sources": [
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "question_id": "q-5",
+    "question_type": "mcq",
+    "difficulty": "beginner",
+    "prompt": "Under ITR-2002 property computation, what does code 2001 represent?",
+    "options": [
+      "A) Rent Received or Receivable",
+      "B) Insurance Premium",
+      "C) Local Rate/Tax",
+      "D) Capital Gains"
+    ],
+    "correct_answer": "A) Rent Received or Receivable",
+    "explanation": "Code 2001 corresponds to 'Rent Received or Receivable' in the property return schedule.",
+    "sources": [
+      {
+        "chunk_id": "itr-2002:pt:II:187:c14",
+        "citation_path": "ITR-2002 > Sch. SECOND > Pt. II",
+        "page_start": 591,
+        "page_end": 1198,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]

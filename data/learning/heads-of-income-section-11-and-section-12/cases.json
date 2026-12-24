@@ -1,0 +1,121 @@
+[
+  {
+    "case_id": "case-1",
+    "title": "Classification of Employee Remuneration",
+    "difficulty": "beginner",
+    "scenario": "Mr. Ali is employed at a manufacturing firm in Lahore. During the tax year, he receives basic salary, a performance bonus, a fixed monthly utility allowance, and reimbursement of personal grocery bills.",
+    "questions": [
+      "Under which section and head of income should Mr. Ali's receipts be taxed?",
+      "Are the fixed monthly utility allowance and reimbursed grocery bills part of his taxable salary?"
+    ],
+    "relevant_provisions": [
+      "Section 11(1)(a)",
+      "Section 12(1)",
+      "Section 12(2)(c)",
+      "Section 12(2)(d)"
+    ],
+    "hints": [
+      "Check whether an employer-employee relationship exists.",
+      "Review statutory provisions regarding allowances and reimbursed personal expenses."
+    ],
+    "detailed_solution": "Mr. Ali's receipts arise from an employment relationship, so they fall under Section 11(1)(a) (Salary) and are governed by Section 12. Under Section 12(2), basic pay, performance bonus, allowances (including fixed utility allowances), and reimbursed personal expenditures (grocery bills) are all fully chargeable to tax under the head 'Salary'.",
+    "incorrect_approaches": [
+      "Treating the utility allowance as Income from Other Sources.",
+      "Excluding reimbursed grocery bills on the grounds that they are personal."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-2",
+    "title": "Evaluating Duty-Expended Allowances",
+    "difficulty": "intermediate",
+    "scenario": "Ms. Fatima receives a travel allowance paid as a fixed percentage of her monthly salary to cover client visits. Additionally, she incurs travel expenses directly on behalf of her employer during official business trips, which are reimbursed.",
+    "questions": [
+      "Does the fixed monthly travel allowance qualify for exclusion under Section 12(2)(c)?",
+      "How is the reimbursement of travel expenses incurred on behalf of the employer treated?"
+    ],
+    "relevant_provisions": [
+      "Section 12(2)(c)",
+      "Section 12(2)(d)",
+      "Section 12 Explanation"
+    ],
+    "hints": [
+      "Read the statutory explanation regarding fixed monthly allowances.",
+      "Distinguish between expenditure incurred on behalf of the employer versus personal employee expenditure."
+    ],
+    "detailed_solution": "Under the Explanation to Section 12(2)(c), an allowance paid in monthly salary on a fixed basis or percentage does not qualify as an allowance solely expended in the performance of duties, so the fixed travel allowance is taxable. However, under Section 12(2)(d), expenditure incurred on behalf of the employer in the performance of duties and reimbursed/paid directly is excluded from salary.",
+    "incorrect_approaches": [
+      "Assuming any allowance labeled 'travel' is automatically tax-exempt.",
+      "Taxing official business expenses incurred directly on behalf of the employer."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  },
+  {
+    "case_id": "case-3",
+    "title": "Multi-Head Income Classification Challenge",
+    "difficulty": "advanced",
+    "scenario": "Dr. Nauman is a salaried professor at a medical university. He also owns commercial property rented out to a bookstore, runs a private diagnostic clinic as a sole proprietor, and sold shares of a listed company yielding a capital gain.",
+    "questions": [
+      "How must Dr. Nauman classify and segregate his various streams of income under the Income Tax Ordinance, 2001?",
+      "Can his salary income be offset by business losses under a different head?"
+    ],
+    "relevant_provisions": [
+      "Section 11(1)",
+      "Section 11(2)",
+      "Section 12"
+    ],
+    "hints": [
+      "Identify how many heads of income apply to Dr. Nauman.",
+      "Recall that Section 11 classifies all income into five specific heads for computation."
+    ],
+    "detailed_solution": "Dr. Nauman's earnings must be classified across multiple heads pursuant to Section 11(1): University salary under 'Salary' (Sec. 12); rent from the bookstore under 'Income from Property'; clinic profits under 'Income from Business'; and share disposal gains under 'Capital Gains'. Each head is computed independently according to its specific statutory rules before arriving at total income.",
+    "incorrect_approaches": [
+      "Aggregating all earnings into a single miscellaneous income figure.",
+      "Treating rental income as part of business income without separate computation."
+    ],
+    "sources": [
+      {
+        "chunk_id": "ito-2001:pt:I:143:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. I",
+        "page_start": 66,
+        "page_end": 68,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      },
+      {
+        "chunk_id": "ito-2001:pt:II:144:c0",
+        "citation_path": "ITO-2001 > Sch. FOURTEENTH > Ch. III > Pt. II",
+        "page_start": 68,
+        "page_end": 76,
+        "authority_label": "STATUTORY LAW",
+        "tax_year": null
+      }
+    ]
+  }
+]
