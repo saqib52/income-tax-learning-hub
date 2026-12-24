@@ -60,7 +60,11 @@ app = FastAPI(
 
 def _get_allowed_origins() -> list[str]:
     raw = os.getenv("ALLOWED_ORIGINS", "").strip()
-    defaults = ["http://localhost:3000", "http://127.0.0.1:3000"]
+    defaults = [
+        "http://localhost:3000",
+        "http://127.0.0.1:3000",
+        "https://income-tax-learning-hub.vercel.app",
+    ]
     if not raw:
         return defaults
     extras = [o.strip().rstrip("/") for o in raw.split(",") if o.strip()]
@@ -70,6 +74,7 @@ def _get_allowed_origins() -> list[str]:
 app.add_middleware(
     CORSMiddleware,
     allow_origins=_get_allowed_origins(),
+    allow_origin_regex=r"https://income-tax-learning-hub.*\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
