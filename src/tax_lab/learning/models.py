@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 from enum import Enum
 from typing import Optional
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 
 class DifficultyLevel(str, Enum):
@@ -21,12 +21,55 @@ class FlashcardKind(str, Enum):
     SECTION_RECALL = "section_recall"
     TAX_RATE = "tax_rate"
     MNEMONIC = "mnemonic"
+    EXCEPTION = "exception"
 
 
 class QuestionType(str, Enum):
     MCQ = "mcq"
     SCENARIO = "scenario"
     SHORT_ANSWER = "short_answer"
+
+
+def _coerce_difficulty(value: object) -> DifficultyLevel:
+    if isinstance(value, DifficultyLevel):
+        return value
+    s = str(value or "").strip().lower()
+    if "begin" in s or "easy" in s or "basic" in s:
+        return DifficultyLevel.BEGINNER
+    if "adv" in s or "hard" in s or "expert" in s:
+        return DifficultyLevel.ADVANCED
+    return DifficultyLevel.INTERMEDIATE
+
+
+def _coerce_flashcard_kind(value: object) -> FlashcardKind:
+    if isinstance(value, FlashcardKind):
+        return value
+    s = str(value or "").strip().lower().replace("-", "_").replace(" ", "_")
+    for member in FlashcardKind:
+        if s == member.value:
+            return member
+    if "except" in s or "exclud" in s:
+        return FlashcardKind.EXCEPTION
+    if "def" in s or "term" in s:
+        return FlashcardKind.DEFINITION
+    if "section" in s or "sec" in s or "recall" in s or "rule" in s:
+        return FlashcardKind.SECTION_RECALL
+    if "rate" in s or "percent" in s or "limit" in s or "slab" in s:
+        return FlashcardKind.TAX_RATE
+    if "mnemon" in s or "tip" in s or "memory" in s or "trick" in s:
+        return FlashcardKind.MNEMONIC
+    return FlashcardKind.CONCEPT
+
+
+def _coerce_question_type(value: object) -> QuestionType:
+    if isinstance(value, QuestionType):
+        return value
+    s = str(value or "").strip().lower().replace("-", "_").replace(" ", "_")
+    if "mcq" in s or "multiple" in s or "choice" in s:
+        return QuestionType.MCQ
+    if "scenario" in s or "case" in s or "practical" in s:
+        return QuestionType.SCENARIO
+    return QuestionType.SHORT_ANSWER
 
 
 class SourceRef(BaseModel):
@@ -94,7 +137,7 @@ class CaseStudy(BaseModel):
 
     case_id: str
     title: str
-    difficulty: DifficultyLevel
+    difficulty: DifficultyLevel = DifficultyLevel.INTERMEDIATE
     scenario: str
     questions: list[str] = Field(default_factory=list)
     relevant_provisions: list[str] = Field(default_factory=list)
@@ -103,16 +146,26 @@ class CaseStudy(BaseModel):
     incorrect_approaches: list[str] = Field(default_factory=list)
     sources: list[SourceRef] = Field(default_factory=list)
 
+    @field_validator("difficulty", mode="before")
+    @classmethod
+    def _normalize_difficulty(cls, v: object) -> DifficultyLevel:
+        return _coerce_difficulty(v)
+
 
 class Flashcard(BaseModel):
-    """Memorization card (definition, section recall, mnemonic, or rate)."""
+    """Memorization card (definition, section recall, mnemonic, rate, or exception)."""
 
     card_id: str
-    kind: FlashcardKind
+    kind: FlashcardKind = FlashcardKind.CONCEPT
     front: str
     back: str
     mnemonic_or_tip: Optional[str] = None
     sources: list[SourceRef] = Field(default_factory=list)
+
+    @field_validator("kind", mode="before")
+    @classmethod
+    def _normalize_kind(cls, v: object) -> FlashcardKind:
+        return _coerce_flashcard_kind(v)
 
 
 class MermaidDiagram(BaseModel):
@@ -132,15 +185,25 @@ class QuizQuestion(BaseModel):
     """Assessment item (MCQ, scenario, or short-answer)."""
 
     question_id: str
-    question_type: QuestionType
-    difficulty: DifficultyLevel
+    question_type: QuestionType = QuestionType.SHORT_ANSWER
+    difficulty: DifficultyLevel = DifficultyLevel.INTERMEDIATE
     prompt: str
     options: list[str] = Field(
         default_factory=list, description="Non-empty for MCQ questions."
     )
-    correct_answer: str
-    explanation: str
+    correct_answer: str = ""
+    explanation: str = ""
     sources: list[SourceRef] = Field(default_factory=list)
+
+    @field_validator("question_type", mode="before")
+    @classmethod
+    def _normalize_question_type(cls, v: object) -> QuestionType:
+        return _coerce_question_type(v)
+
+    @field_validator("difficulty", mode="before")
+    @classmethod
+    def _normalize_difficulty(cls, v: object) -> DifficultyLevel:
+        return _coerce_difficulty(v)
 
 
 class VerificationResult(BaseModel):

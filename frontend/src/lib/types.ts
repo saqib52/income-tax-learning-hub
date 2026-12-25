@@ -60,7 +60,7 @@ export interface CaseStudy {
 
 export interface Flashcard {
   card_id: string;
-  kind: "concept" | "definition" | "section_recall" | "tax_rate" | "mnemonic";
+  kind: "concept" | "definition" | "section_recall" | "tax_rate" | "mnemonic" | "exception";
   front: string;
   back: string;
   mnemonic_or_tip?: string | null;
