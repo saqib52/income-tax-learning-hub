@@ -11,7 +11,8 @@ export default function GeneratePage() {
   const { refreshPacks } = usePackContext();
   const [topic, setTopic] = useState("");
   const [rawQueries, setRawQueries] = useState("");
-  const [topK, setTopK] = useState(5);
+  const [topK, setTopK] = useState(3);
+  const [statutoryOnly, setStatutoryOnly] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [success, setSuccess] = useState<string | null>(null);
@@ -31,7 +32,7 @@ export default function GeneratePage() {
         topic: topic.trim(),
         queries,
         top_k: topK,
-        statutory_only: true,
+        statutory_only: statutoryOnly,
       });
       await refreshPacks(pack.slug);
       setSuccess(
@@ -50,7 +51,7 @@ export default function GeneratePage() {
       <div>
         <h1 className="text-2xl font-bold text-slate-900">Generate New Study Pack</h1>
         <p className="mt-1 text-sm text-slate-600">
-          Creates a verified pack (bilingual notes, Mermaid diagrams, 3 case studies, flashcards, and quiz) with automatic Gemini retry & model fallback.
+          Pulls balanced sources from <strong>ITO 2001</strong>, <strong>ITR 2002</strong>, and <strong>KPMG / WHT Card (TY-2027)</strong> — clearly tagging statutory law vs. summary rates.
         </p>
       </div>
 
@@ -78,18 +79,28 @@ export default function GeneratePage() {
           />
         </div>
 
-        <div>
-          <label className="mb-1 block text-sm font-medium text-slate-700">
-            Source chunks per query: <strong>{topK}</strong>
+        <div className="flex flex-wrap items-center gap-8">
+          <div>
+            <label className="mb-1 block text-sm font-medium text-slate-700">
+              Chunks per source per query: <strong>{topK}</strong>
+            </label>
+            <input
+              type="range"
+              min={2}
+              max={6}
+              value={topK}
+              onChange={(e) => setTopK(Number(e.target.value))}
+              className="w-60"
+            />
+          </div>
+          <label className="flex items-center gap-2 text-sm text-slate-700">
+            <input
+              type="checkbox"
+              checked={statutoryOnly}
+              onChange={(e) => setStatutoryOnly(e.target.checked)}
+            />
+            Statutory law only (exclude KPMG / WHT Card)
           </label>
-          <input
-            type="range"
-            min={3}
-            max={8}
-            value={topK}
-            onChange={(e) => setTopK(Number(e.target.value))}
-            className="w-60"
-          />
         </div>
 
         <button

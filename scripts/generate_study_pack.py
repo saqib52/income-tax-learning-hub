@@ -16,7 +16,7 @@ from tax_lab.learning.exporter import export_study_pack  # noqa: E402
 from tax_lab.learning.study_pack_builder import generate_study_pack  # noqa: E402
 from tax_lab.rag.chunker import load_chunks_jsonl  # noqa: E402
 from tax_lab.rag.keyword_index import KeywordBM25Index  # noqa: E402
-from tax_lab.rag.retriever import HybridRetriever  # noqa: E402
+from tax_lab.rag.retriever import HybridRetriever, retrieve_balanced_sources  # noqa: E402
 
 
 def _load_env() -> None:
@@ -44,8 +44,13 @@ def main() -> int:
         default=None,
         help="Additional targeted retrieval query (can be repeated).",
     )
-    parser.add_argument("--top-k", type=int, default=5, help="Chunks per retrieval query.")
-    parser.add_argument("--statutory-only", action="store_true", default=True)
+    parser.add_argument("--top-k", type=int, default=3, help="Chunks per source per query.")
+    parser.add_argument(
+        "--statutory-only",
+        action="store_true",
+        default=False,
+        help="Exclude non-statutory KPMG/WHT Card chunks (default: include all 3 sources).",
+    )
     parser.add_argument(
         "--chunks-file",
         type=Path,
@@ -66,18 +71,13 @@ def main() -> int:
     retriever = HybridRetriever(KeywordBM25Index(chunks))
 
     queries = args.queries or [args.topic]
-    seen: dict[str, object] = {}
-    hits = []
-    for q in queries:
-        for h in retriever.retrieve(
-            q,
-            top_k=args.top_k,
-            statutory_only=True if args.statutory_only else None,
-            use_vector=False,
-        ):
-            if h.chunk.chunk_id not in seen:
-                seen[h.chunk.chunk_id] = True
-                hits.append(h)
+    hits = retrieve_balanced_sources(
+        retriever,
+        queries,
+        per_source_k=args.top_k,
+        statutory_only=args.statutory_only,
+        use_vector=False,
+    )
 
     print(f"Retrieved {len(hits)} unique source chunk(s) for '{args.topic}'.")
     pack = generate_study_pack(args.topic, hits)

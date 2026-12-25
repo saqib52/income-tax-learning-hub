@@ -24,7 +24,7 @@ STRICT RULES:
 1. Educational use ONLY. Do NOT act as a tax calculator or give professional advisory.
 2. Rely ONLY on the provided source chunks. NEVER invent legal provisions, section numbers, or tax rates.
 3. Every `sources` list MUST contain objects referencing exact `chunk_id`, `citation_path`, `page_start`, `page_end`, `authority_label`, and `tax_year` copied verbatim from the provided chunks.
-4. Distinguish clearly between `[STATUTORY LAW]` (Ordinance/Rules/Finance Acts) and `[NON-STATUTORY SUMMARY]` (KPMG/WHT Card).
+4. Synthesize ALL provided sources (Income Tax Ordinance 2001, Income Tax Rules 2002, and KPMG/WHT Card rates) whenever relevant chunks are present. Distinguish clearly between `[STATUTORY LAW]` (Ordinance/Rules/Finance Acts) and `[NON-STATUTORY SUMMARY]` (KPMG/WHT Card) — never present a KPMG summary rate as statutory law without tagging it.
 5. Write clear, accurate Urdu explanations alongside simple English explanations. Keep statutory section numbers and key legal terms accurate.
 6. All Mermaid diagram node labels containing parentheses or brackets MUST be wrapped in double quotes, e.g. A["Salary (Sec. 12)"].
 7. Return ONLY valid JSON matching the requested schema.

@@ -3,7 +3,7 @@
 from tax_lab.models.legal import DocumentType
 from tax_lab.rag.keyword_index import KeywordBM25Index, extract_query_citations
 from tax_lab.rag.models import ChunkRecord
-from tax_lab.rag.retriever import HybridRetriever
+from tax_lab.rag.retriever import HybridRetriever, retrieve_balanced_sources
 
 
 def _sample_chunks() -> list[ChunkRecord]:
@@ -70,10 +70,19 @@ def test_exact_section_boost_ranks_statutory_section_first():
     assert hits[0].citation_boost > 0
 
 
-def test_statutory_only_filter_excludes_kpmg_card():
+def test_balanced_sources_includes_ito_itr_and_kpmg():
     kw = KeywordBM25Index(_sample_chunks())
-    hits = kw.search("153 goods rate", top_k=5, statutory_only=True)
-    assert all(h.chunk.is_statutory_law for h in hits)
+    retriever = HybridRetriever(kw)
+    hits = retrieve_balanced_sources(
+        retriever,
+        ["153 goods statement rate"],
+        per_source_k=1,
+        statutory_only=False,
+    )
+    source_ids = {h.chunk.source_id for h in hits}
+    assert "ito-2001" in source_ids
+    assert "itr-2002" in source_ids
+    assert "wht-card-ty-2027" in source_ids
 
 
 def test_main_body_section_outranks_schedule_section():

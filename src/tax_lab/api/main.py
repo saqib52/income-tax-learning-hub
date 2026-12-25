@@ -40,7 +40,7 @@ from tax_lab.learning.study_pack_builder import generate_study_pack
 from tax_lab.rag.keyword_index import KeywordBM25Index
 from tax_lab.rag.models import GroundedAnswer
 from tax_lab.rag.qa_engine import answer_question
-from tax_lab.rag.retriever import HybridRetriever
+from tax_lab.rag.retriever import HybridRetriever, retrieve_balanced_sources
 from tax_lab.rag.vector_store import NeonPgVectorStore, NeonVectorConfig
 
 logger = logging.getLogger(__name__)
@@ -213,8 +213,8 @@ class QARequest(BaseModel):
 class GeneratePackRequest(BaseModel):
     topic: str = Field(..., min_length=2)
     queries: list[str] = Field(default_factory=list)
-    top_k: int = Field(default=5, ge=2, le=10)
-    statutory_only: bool = True
+    top_k: int = Field(default=3, ge=1, le=8)
+    statutory_only: bool = False
 
 
 class CaseProgressRequest(BaseModel):
@@ -354,18 +354,13 @@ def generate_pack(req: GeneratePackRequest) -> StudyPack:
 
     queries = [q.strip() for q in req.queries if q.strip()] or [req.topic.strip()]
     retriever = HybridRetriever(_get_bm25_index())
-    seen: set[str] = set()
-    hits = []
-    for q in queries:
-        for h in retriever.retrieve(
-            q,
-            top_k=req.top_k,
-            statutory_only=True if req.statutory_only else None,
-            use_vector=False,
-        ):
-            if h.chunk.chunk_id not in seen:
-                seen.add(h.chunk.chunk_id)
-                hits.append(h)
+    hits = retrieve_balanced_sources(
+        retriever,
+        queries,
+        per_source_k=req.top_k,
+        statutory_only=req.statutory_only,
+        use_vector=False,
+    )
 
     if not hits:
         raise HTTPException(

@@ -91,3 +91,39 @@ class HybridRetriever:
 
         merged.sort(key=lambda h: h.score, reverse=True)
         return merged[:top_k]
+
+
+DEFAULT_STUDY_SOURCES: tuple[str, ...] = ("ito-2001", "itr-2002", "wht-card-ty-2027")
+
+
+def retrieve_balanced_sources(
+    retriever: HybridRetriever,
+    queries: list[str],
+    *,
+    per_source_k: int = 3,
+    statutory_only: bool = False,
+    sources: tuple[str, ...] = DEFAULT_STUDY_SOURCES,
+    use_vector: bool = False,
+) -> list[RetrievalHit]:
+    """Retrieve deduplicated chunks balanced across ITO-2001, ITR-2002, and KPMG WHT Card."""
+    active_sources = (
+        ("ito-2001", "itr-2002") if statutory_only else sources
+    )
+    seen: set[str] = set()
+    hits: list[RetrievalHit] = []
+
+    for q in queries:
+        for src in active_sources:
+            src_hits = retriever.retrieve(
+                q,
+                top_k=per_source_k,
+                source_ids={src},
+                statutory_only=True if statutory_only else None,
+                use_vector=use_vector,
+            )
+            for h in src_hits:
+                if h.chunk.chunk_id not in seen:
+                    seen.add(h.chunk.chunk_id)
+                    hits.append(h)
+
+    return hits
