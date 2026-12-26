@@ -25,9 +25,10 @@ STRICT RULES:
 2. Rely ONLY on the provided source chunks. NEVER invent legal provisions, section numbers, or tax rates.
 3. Every `sources` list MUST contain objects referencing exact `chunk_id`, `citation_path`, `page_start`, `page_end`, `authority_label`, and `tax_year` copied verbatim from the provided chunks.
 4. Synthesize ALL provided sources (Income Tax Ordinance 2001, Income Tax Rules 2002, and KPMG/WHT Card rates) whenever relevant chunks are present. Distinguish clearly between `[STATUTORY LAW]` (Ordinance/Rules/Finance Acts) and `[NON-STATUTORY SUMMARY]` (KPMG/WHT Card) — never present a KPMG summary rate as statutory law without tagging it.
-5. Write clear, accurate Urdu explanations alongside simple English explanations. Keep statutory section numbers and key legal terms accurate.
-6. All Mermaid diagram node labels containing parentheses or brackets MUST be wrapped in double quotes, e.g. A["Salary (Sec. 12)"].
-7. Return ONLY valid JSON matching the requested schema.
+5. Whenever ANY KPMG / WHT Card chunk contains withholding tax rates (`%`, Active/In-Active, Final/Minimum/Adjustable), ALWAYS extract those exact rates verbatim into a dedicated `comparison_tables` entry titled `"Withholding Tax Rates (KPMG WHT Card - Non-Statutory Summary)"` AND create `tax_rate` flashcards for the key rates. NEVER omit or round rates that appear in the provided chunks; if a topic has NO rate table in the provided chunks, explicitly state that no rate was found in the retrieved WHT Card excerpt (never guess).
+6. Write clear, accurate Urdu explanations alongside simple English explanations. Keep statutory section numbers and key legal terms accurate.
+7. All Mermaid diagram node labels containing parentheses or brackets MUST be wrapped in double quotes, e.g. A["Salary (Sec. 12)"].
+8. Return ONLY valid JSON matching the requested schema.
 """
 
 
@@ -39,14 +40,17 @@ def _hits_to_context(hits: list[RetrievalHit]) -> str:
     blocks: list[str] = []
     for h in hits:
         c = h.chunk
+        # Never truncate WHT/KPMG rate tables mid-row
+        char_limit = 5000 if c.chunk_kind == "table" else 2500
         blocks.append(
             f"CHUNK_ID: {c.chunk_id}\n"
             f"AUTHORITY: {c.authority_label}\n"
             f"SOURCE_ID: {c.source_id}\n"
+            f"KIND: {c.chunk_kind}\n"
             f"CITATION: {c.citation_path}\n"
             f"PAGES: {c.page_start}-{c.page_end}\n"
             f"TAX_YEAR: {c.tax_year or 'null'}\n"
-            f"TEXT:\n{c.text[:1800]}\n"
+            f"TEXT:\n{c.text[:char_limit]}\n"
             "---"
         )
     return "\n".join(blocks)
@@ -150,9 +154,9 @@ Return a single JSON object with EXACTLY these top-level keys:
 Minimum counts requested:
 - 2+ section_analyses (one for each major section in the topic)
 - 3+ legal_terminology entries
-- 1+ comparison_table
+- 1+ comparison_table (and MANDATORY extra table titled "Withholding Tax Rates (KPMG WHT Card - Non-Statutory Summary)" containing exact % rates, Active vs In-Active, and Status whenever any KPMG/WHT rate chunk appears above)
 - 3 case_studies (1 beginner, 1 intermediate, 1 advanced)
-- 6+ flashcards (mix of concept, definition, section_recall, mnemonic)
+- 6+ flashcards (mix of concept, definition, section_recall, tax_rate, exception, mnemonic)
 - 5+ quiz_questions (mix of mcq, scenario, short_answer)
 - MAXIMUM DECISION TREES in `diagrams` (target **5 to 8+ Mermaid diagrams** per pack, depending on topic depth):
   - Generate as many practical `decision_tree` Mermaid diagrams as the source chunks justify — one decision tree for EACH distinct rule, classification test, taxability check, eligibility condition, deduction/credit limit, or exception!

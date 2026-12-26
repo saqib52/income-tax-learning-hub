@@ -79,6 +79,18 @@ def _compute_citation_boost(chunk: ChunkRecord, q_cits: dict[str, set[str]]) -> 
             boost += 2.5
             reasons.append(f"table_section:{sec}")
 
+    # Prefer KPMG/WHT rate tables (containing Rate % / Active / Status) over plain exemption lists
+    if chunk.document_type == DocumentType.KPMG_CARD and chunk.chunk_kind == "table":
+        text_lower = chunk.text.lower()
+        rate_signals = sum(
+            1
+            for kw in ("rate", "%", "in-active", "active", "adjustable", "minimum", "final")
+            if kw in text_lower
+        )
+        if rate_signals >= 3:
+            boost += 4.5
+            reasons.append("wht_rate_table")
+
     for rule in q_cits["rules"]:
         if chunk.unit_type == "rule" and chunk_num == rule:
             boost += 8.0
