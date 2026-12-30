@@ -54,7 +54,7 @@ export default function FlashcardsPage() {
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h1 className="text-2xl font-bold text-slate-900">Flashcards & Memorization</h1>
+        <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">Flashcards & Memorization</h1>
         <select
           value={kindFilter}
           onChange={(e) => {
@@ -62,7 +62,7 @@ export default function FlashcardsPage() {
             setIndex(0);
             setFlipped(false);
           }}
-          className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm sm:w-auto sm:py-1.5"
         >
           <option value="all">All types</option>
           {kinds.map((k) => <option key={k} value={k}>{k}</option>)}
@@ -86,17 +86,17 @@ export default function FlashcardsPage() {
 
           <div
             onClick={() => setFlipped((f) => !f)}
-            className="min-h-[260px] cursor-pointer rounded-2xl border border-slate-200 bg-white p-8 shadow-sm transition hover:border-brand-600"
+            className="min-h-[210px] cursor-pointer rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition hover:border-brand-600 sm:min-h-[260px] sm:p-8"
           >
             {!flipped ? (
               <div className="flex h-full flex-col justify-center">
-                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-brand-600">Front · Click to flip</p>
-                <p className="text-2xl font-semibold text-slate-900">{card.front}</p>
+                <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-brand-600">Front · Tap to flip</p>
+                <p className="text-lg font-semibold text-slate-900 sm:text-2xl">{card.front}</p>
               </div>
             ) : (
               <div className="space-y-4">
                 <p className="text-xs font-semibold uppercase tracking-wide text-emerald-700">Answer</p>
-                <p className="text-lg leading-relaxed text-slate-800">{card.back}</p>
+                <p className="text-base leading-relaxed text-slate-800 sm:text-lg">{card.back}</p>
                 {card.mnemonic_or_tip && (
                   <div className="rounded-lg border border-brand-100 bg-brand-50 p-3 text-sm text-brand-900">
                     <strong>Memory Tip:</strong> {card.mnemonic_or_tip}
@@ -107,37 +107,37 @@ export default function FlashcardsPage() {
             )}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <div className="flex gap-2">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <div className="grid grid-cols-3 gap-2 sm:flex">
               <button
                 onClick={() => { setIndex((i) => (i - 1 + cards.length) % cards.length); setFlipped(false); }}
-                className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm hover:bg-slate-50"
+                className="inline-flex items-center justify-center gap-1 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm hover:bg-slate-50 sm:py-2"
               >
                 <ChevronLeft className="h-4 w-4" /> Prev
               </button>
               <button
                 onClick={() => setFlipped((f) => !f)}
-                className="inline-flex items-center gap-1 rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white hover:bg-brand-700"
+                className="inline-flex items-center justify-center gap-1 rounded-lg bg-brand-600 px-3 py-2.5 text-sm font-medium text-white hover:bg-brand-700 sm:px-4 sm:py-2"
               >
-                <RotateCw className="h-4 w-4" /> Flip Card
+                <RotateCw className="h-4 w-4" /> Flip
               </button>
               <button
                 onClick={() => { setIndex((i) => (i + 1) % cards.length); setFlipped(false); }}
-                className="inline-flex items-center gap-1 rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm hover:bg-slate-50"
+                className="inline-flex items-center justify-center gap-1 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm hover:bg-slate-50 sm:py-2"
               >
                 Next <ChevronRight className="h-4 w-4" />
               </button>
             </div>
-            <div className="flex gap-2">
+            <div className="grid grid-cols-2 gap-2 sm:flex">
               <button
                 onClick={() => void setStatus(true)}
-                className="rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm font-medium text-emerald-800 hover:bg-emerald-100"
+                className="rounded-lg border border-emerald-300 bg-emerald-50 px-3 py-2.5 text-sm font-medium text-emerald-800 hover:bg-emerald-100 sm:py-2"
               >
                 Mastered
               </button>
               <button
                 onClick={() => void setStatus(false)}
-                className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-sm font-medium text-amber-800 hover:bg-amber-100"
+                className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2.5 text-sm font-medium text-amber-800 hover:bg-amber-100 sm:py-2"
               >
                 Needs Review
               </button>

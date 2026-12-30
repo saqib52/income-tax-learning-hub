@@ -34,7 +34,7 @@ export default function NotesPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-slate-900">{n.topic_title}</h1>
+        <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">{n.topic_title}</h1>
         <p className="mt-1 text-xs text-slate-500">
           Verification:{" "}
           <strong className={pack.verification.passed ? "text-emerald-700" : "text-amber-700"}>
@@ -45,12 +45,12 @@ export default function NotesPage() {
       </div>
 
       <div className="rounded-xl border border-slate-200 bg-white shadow-sm">
-        <div className="flex flex-wrap gap-1 border-b border-slate-200 p-2">
+        <div className="flex gap-1.5 overflow-x-auto border-b border-slate-200 p-2 sm:flex-wrap">
           {tabs.map((t) => (
             <button
               key={t.key}
               onClick={() => setTab(t.key)}
-              className={`rounded-lg px-3 py-1.5 text-sm font-medium transition ${
+              className={`shrink-0 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs font-medium transition sm:text-sm ${
                 tab === t.key
                   ? "bg-brand-600 text-white"
                   : "text-slate-600 hover:bg-slate-100"
@@ -60,7 +60,7 @@ export default function NotesPage() {
             </button>
           ))}
         </div>
-        <div className="p-6">
+        <div className="p-4 sm:p-6">
           {tab === "simple" && <p className="leading-relaxed text-slate-700">{n.simple_english_overview}</p>}
           {tab === "urdu" && <p className="font-urdu-rtl text-lg text-slate-800">{n.urdu_overview}</p>}
           {tab === "detailed" && (
@@ -117,7 +117,7 @@ export default function NotesPage() {
       <section className="space-y-4">
         <h2 className="text-xl font-semibold text-slate-900">Section-by-Section Analysis</h2>
         {n.section_analyses.map((sec, idx) => (
-          <div key={idx} className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+          <div key={idx} className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
             <h3 className="text-lg font-semibold text-brand-700">
               Section {sec.section_number} — {sec.title}
             </h3>

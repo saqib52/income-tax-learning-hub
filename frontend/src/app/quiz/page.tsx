@@ -41,7 +41,7 @@ export default function QuizPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold text-slate-900">Quiz & Assessment — {pack.topic}</h1>
+      <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">Quiz & Assessment — {pack.topic}</h1>
 
       {scoreMsg && (
         <div className="rounded-xl border border-brand-100 bg-brand-50 p-4 text-sm font-semibold text-brand-900">
@@ -56,7 +56,7 @@ export default function QuizPage() {
             const picked = answers[q.question_id];
             const isCorrect = picked === q.correct_answer;
             return (
-              <div key={q.question_id} className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
+              <div key={q.question_id} className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
                 <p className="font-medium text-slate-900">
                   {idx + 1}. <span className="text-xs uppercase text-slate-500">({q.difficulty})</span> {q.prompt}
                 </p>
@@ -102,7 +102,7 @@ export default function QuizPage() {
           {!submitted && (
             <button
               onClick={() => void handleSubmit()}
-              className="rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-700"
+              className="w-full rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-700 sm:w-auto"
             >
               Submit Quiz
             </button>

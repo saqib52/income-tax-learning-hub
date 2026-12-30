@@ -37,7 +37,7 @@ export default function OverviewPage() {
     <div className="space-y-8">
       <div className="flex flex-wrap items-start justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold tracking-tight text-slate-900">
+          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
             Pakistan Income Tax Learning Lab
           </h1>
           <p className="mt-1 text-sm text-slate-600">
@@ -46,7 +46,7 @@ export default function OverviewPage() {
         </div>
         <Link
           href="/generate"
-          className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-brand-700"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-medium text-white shadow-sm hover:bg-brand-700 sm:w-auto sm:py-2"
         >
           <Sparkles className="h-4 w-4" />
           New Study Pack
@@ -60,15 +60,15 @@ export default function OverviewPage() {
         <StatCard label="Indexed Chunks" value={data.stats.total_chunks} icon={Database} />
       </div>
 
-      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
         <h2 className="mb-4 text-lg font-semibold text-slate-900">Study Pack Library</h2>
         {data.packs.length === 0 ? (
           <p className="text-sm text-slate-500">
             No study packs yet. Create one in <Link className="text-brand-600 underline" href="/generate">Generate Pack</Link>.
           </p>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+            <table className="w-full min-w-[560px] text-left text-sm">
               <thead className="border-b border-slate-200 text-xs uppercase text-slate-500">
                 <tr>
                   <th className="py-2 pr-4">Topic</th>
@@ -112,10 +112,10 @@ export default function OverviewPage() {
         )}
       </section>
 
-      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+      <section className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
         <h2 className="mb-4 text-lg font-semibold text-slate-900">Source Documents</h2>
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-sm">
+        <div className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">
+          <table className="w-full min-w-[480px] text-left text-sm">
             <thead className="border-b border-slate-200 text-xs uppercase text-slate-500">
               <tr>
                 <th className="py-2 pr-4">Source ID</th>
@@ -140,7 +140,7 @@ export default function OverviewPage() {
             </tbody>
           </table>
         </div>
-        <div className="mt-4 flex gap-3 text-xs text-slate-600">
+        <div className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-xs text-slate-600">
           <span>
             Neon PgVector:{" "}
             <strong className={data.neon_configured ? "text-emerald-700" : "text-slate-500"}>
@@ -170,12 +170,12 @@ function StatCard({
   icon: React.ComponentType<{ className?: string }>;
 }) {
   return (
-    <div className="rounded-xl border border-slate-200 bg-white p-5 shadow-sm">
-      <div className="flex items-center justify-between text-slate-500">
-        <span className="text-xs font-medium uppercase tracking-wide">{label}</span>
-        <Icon className="h-4 w-4 text-brand-600" />
+    <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-5">
+      <div className="flex items-center justify-between gap-2 text-slate-500">
+        <span className="text-[11px] font-medium uppercase tracking-wide sm:text-xs">{label}</span>
+        <Icon className="h-4 w-4 shrink-0 text-brand-600" />
       </div>
-      <p className="mt-2 text-2xl font-bold text-slate-900">{value.toLocaleString()}</p>
+      <p className="mt-2 text-xl font-bold text-slate-900 sm:text-2xl">{value.toLocaleString()}</p>
     </div>
   );
 }

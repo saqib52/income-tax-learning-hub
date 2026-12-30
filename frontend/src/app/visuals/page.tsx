@@ -22,14 +22,14 @@ export default function VisualsPage() {
 
   return (
     <div className="space-y-6">
-      <h1 className="text-2xl font-bold text-slate-900">Visual Learning — {pack.topic}</h1>
+      <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">Visual Learning — {pack.topic}</h1>
       {pack.diagrams.length === 0 ? (
         <p className="text-sm text-slate-500">No diagrams in this study pack.</p>
       ) : (
         pack.diagrams.map((d) => (
-          <div key={d.diagram_id} className="space-y-3 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div className="flex items-center justify-between">
-              <h2 className="text-lg font-semibold text-slate-900">{d.title}</h2>
+          <div key={d.diagram_id} className="space-y-3 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-base font-semibold text-slate-900 sm:text-lg">{d.title}</h2>
               <span className="rounded-full bg-brand-50 px-2.5 py-0.5 text-xs font-medium text-brand-700">
                 {d.diagram_type}
               </span>

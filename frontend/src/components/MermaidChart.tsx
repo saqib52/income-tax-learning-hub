@@ -49,7 +49,7 @@ export function MermaidChart({ code }: { code: string }) {
 
   return (
     <div
-      className="overflow-x-auto rounded-lg border border-slate-200 bg-white p-4"
+      className="max-w-full overflow-x-auto rounded-lg border border-slate-200 bg-white p-2 sm:p-4 [&_svg]:max-w-full [&_svg]:h-auto"
       dangerouslySetInnerHTML={{ __html: svg }}
     />
   );

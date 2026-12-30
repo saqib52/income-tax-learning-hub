@@ -35,11 +35,11 @@ export default function CasesPage() {
   return (
     <div className="space-y-6">
       <div className="flex flex-wrap items-center justify-between gap-4">
-        <h1 className="text-2xl font-bold text-slate-900">Case Study Practice</h1>
+        <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">Case Study Practice</h1>
         <select
           value={filter}
           onChange={(e) => setFilter(e.target.value)}
-          className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm"
+          className="w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm sm:w-auto sm:py-1.5"
         >
           <option value="all">All difficulties</option>
           <option value="beginner">Beginner</option>
@@ -52,13 +52,13 @@ export default function CasesPage() {
         const key = `${pack.slug}:${c.case_id}`;
         const isDone = completed.includes(key);
         return (
-          <div key={c.case_id} className="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-            <div className="flex items-center justify-between gap-2">
-              <div className="flex items-center gap-2">
+          <div key={c.case_id} className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-brand-100 px-2.5 py-0.5 text-xs font-semibold uppercase text-brand-700">
                   {c.difficulty}
                 </span>
-                <h2 className="text-lg font-semibold text-slate-900">{c.title}</h2>
+                <h2 className="text-base font-semibold text-slate-900 sm:text-lg">{c.title}</h2>
               </div>
               {isDone && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-medium text-emerald-700">
@@ -118,7 +118,7 @@ export default function CasesPage() {
             {!isDone && (
               <button
                 onClick={() => void markDone(key)}
-                className="rounded-lg bg-brand-600 px-4 py-2 text-sm font-medium text-white hover:bg-brand-700"
+                className="w-full rounded-lg bg-brand-600 px-4 py-2.5 text-sm font-medium text-white hover:bg-brand-700 sm:w-auto sm:py-2"
               >
                 Mark Case Completed
               </button>

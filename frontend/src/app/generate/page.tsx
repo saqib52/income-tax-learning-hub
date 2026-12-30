@@ -49,13 +49,13 @@ export default function GeneratePage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-slate-900">Generate New Study Pack</h1>
+        <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">Generate New Study Pack</h1>
         <p className="mt-1 text-sm text-slate-600">
           Pulls balanced sources from <strong>ITO 2001</strong>, <strong>ITR 2002</strong>, and <strong>KPMG / WHT Card (TY-2027)</strong> — clearly tagging statutory law vs. summary rates.
         </p>
       </div>
 
-      <form onSubmit={handleGenerate} className="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
+      <form onSubmit={handleGenerate} className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
         <div>
           <label className="mb-1 block text-sm font-medium text-slate-700">Topic / Chapter Title</label>
           <input
@@ -79,8 +79,8 @@ export default function GeneratePage() {
           />
         </div>
 
-        <div className="flex flex-wrap items-center gap-8">
-          <div>
+        <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-8">
+          <div className="w-full sm:w-auto">
             <label className="mb-1 block text-sm font-medium text-slate-700">
               Chunks per source per query: <strong>{topK}</strong>
             </label>
@@ -90,7 +90,7 @@ export default function GeneratePage() {
               max={6}
               value={topK}
               onChange={(e) => setTopK(Number(e.target.value))}
-              className="w-60"
+              className="w-full sm:w-60"
             />
           </div>
           <label className="flex items-center gap-2 text-sm text-slate-700">
@@ -106,7 +106,7 @@ export default function GeneratePage() {
         <button
           type="submit"
           disabled={loading}
-          className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-700 disabled:opacity-50"
+          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-700 disabled:opacity-50 sm:w-auto"
         >
           <Sparkles className="h-4 w-4" />
           {loading ? "Generating & Verifying…" : "Generate & Verify Study Pack"}

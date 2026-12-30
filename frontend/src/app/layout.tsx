@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Noto_Naskh_Arabic } from "next/font/google";
 import "./globals.css";
 import { AuthGate } from "@/components/AuthGate";
@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   description: "AI-powered educational platform for Pakistan Income Tax Law",
 };
 
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+};
+
 export default function RootLayout({
   children,
 }: {
@@ -24,11 +29,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} ${notoUrdu.variable}`}>
-      <body className="flex min-h-screen font-sans antialiased">
+      <body className="flex min-h-screen flex-col overflow-x-hidden font-sans antialiased lg:flex-row">
         <AuthGate>
           <PackProvider>
             <Sidebar />
-            <main className="flex-1 overflow-y-auto px-8 py-8">
+            <main className="min-w-0 flex-1 overflow-y-auto px-4 py-5 sm:px-6 sm:py-6 lg:px-8 lg:py-8">
               <div className="mx-auto max-w-5xl">{children}</div>
             </main>
           </PackProvider>

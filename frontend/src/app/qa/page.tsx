@@ -38,31 +38,31 @@ export default function QAPage() {
   return (
     <div className="space-y-6">
       <div>
-        <h1 className="text-2xl font-bold text-slate-900">AI Q&A Assistant (Hybrid RAG)</h1>
+        <h1 className="text-xl font-bold text-slate-900 sm:text-2xl">AI Q&A Assistant (Hybrid RAG)</h1>
         <p className="mt-1 text-sm text-slate-600">
           Searches your indexed PDFs and strictly separates <strong>[STATUTORY LAW]</strong> from <strong>[NON-STATUTORY SUMMARY]</strong>.
         </p>
       </div>
 
-      <form onSubmit={handleSearch} className="space-y-4 rounded-xl border border-slate-200 bg-white p-6 shadow-sm">
-        <div className="flex gap-2">
+      <form onSubmit={handleSearch} className="space-y-4 rounded-xl border border-slate-200 bg-white p-4 shadow-sm sm:p-6">
+        <div className="flex flex-col gap-2 sm:flex-row">
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="e.g., Section 153 withholding tax rate  or  Section 11 heads of income"
-            className="flex-1 rounded-lg border border-slate-300 px-3 py-2 text-sm focus:border-brand-600 focus:outline-none"
+            placeholder="e.g., Section 153 withholding tax rate"
+            className="w-full flex-1 rounded-lg border border-slate-300 px-3 py-2.5 text-sm focus:border-brand-600 focus:outline-none sm:py-2"
           />
           <button
             type="submit"
             disabled={loading}
-            className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-5 py-2 text-sm font-medium text-white hover:bg-brand-700 disabled:opacity-50"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-600 px-5 py-2.5 text-sm font-medium text-white hover:bg-brand-700 disabled:opacity-50 sm:w-auto sm:py-2"
           >
             <Search className="h-4 w-4" />
             {loading ? "Searching…" : "Search"}
           </button>
         </div>
 
-        <div className="flex flex-wrap items-center gap-6 text-sm text-slate-700">
+        <div className="flex flex-wrap items-center gap-x-5 gap-y-2.5 text-sm text-slate-700">
           <label className="flex items-center gap-2">
             <input type="checkbox" checked={statutoryOnly} onChange={(e) => setStatutoryOnly(e.target.checked)} />
             Statutory law only
